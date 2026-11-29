@@ -56,6 +56,20 @@
     </div>
   </section>
 
+
+  <section class="card" id="anylanguage">
+    <div class="card-head"><h3>Any language</h3><span class="muted">paste a receipt's text</span></div>
+    <p class="fineprint">
+      qayd reads receipts in any language and any digit system: Arabic-Indic digits (٥٣٨٫٠٠),
+      decimal commas (45,90), and the words that mean "total" in Arabic, English, French, German,
+      Spanish, Italian, Portuguese, Turkish, Malay, Indonesian, Russian, Persian, Urdu and Hindi.
+      Currency symbols and codes are recognised too. This panel uses the rule engine, not the trained
+      token model, so it is a preview of the parsing layer rather than a model score.
+    </p>
+    <textarea id="tmInput" class="tm-box" spellcheck="false"></textarea>
+    <div class="tm-actions"><button id="tmRun" class="btn">Read this receipt</button></div>
+    <div id="tmOut" class="tm-out"></div>
+  </section>
   <section class="card" id="journal">
     <div class="card-head">
       <h3>Journal entry</h3>
@@ -90,5 +104,6 @@
   </footer>
 </main>
 <script src="app.js"></script>
+<script src="textmode.js"></script>
 </body>
 </html>

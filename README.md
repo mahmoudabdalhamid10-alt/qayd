@@ -20,6 +20,41 @@ Live demo: **https://mahmoudabdalhamid10-alt.github.io/qayd/**
 The baseline is what most receipt scripts do: take the last number on a line containing "total", or
 the largest number on the receipt. It gets a third of them. The model gets seven in ten.
 
+
+## Any language
+
+Receipts do not arrive in one language and they do not agree on how to write a number.
+qayd normalises all of it before it looks for a total:
+
+- **Digits**: Arabic-Indic (٥٣٨٫٠٠), Persian (۲۵۰) and Latin digits all become plain numbers.
+- **Separators**: `1.234,50` and `1,234.50` both read as 1234.50; a trailing one or two digits
+  after a comma are treated as decimals (`45,90` -> 45.90).
+- **Words for total**: Arabic (إجمالي، المجموع، المبلغ، صافي), English, French, German, Spanish,
+  Italian, Portuguese, Turkish, Malay, Indonesian, Russian, Persian, Urdu and Hindi.
+- **Currency**: EGP, SAR, AED, KWD, QAR, USD, EUR, GBP, TRY, INR, MYR, IDR, JPY, CNY, recognised
+  from both codes and symbols (ج.م, ر.س, €, £, ₺, ₹, ¥, RM).
+- **Account codes**: the expense classifier matches Arabic merchant names too
+  (صيدلية -> Pharmacy, مطعم -> Dining, بنزين -> Fuel, سوبر ماركت -> Groceries).
+
+To OCR in another language, install the Tesseract packs and pass them:
+
+```bash
+sudo apt-get install -y tesseract-ocr-ara tesseract-ocr-deu tesseract-ocr-fra
+python src/pipeline.py --input receipts/*.jpg --lang ara+eng --output journal.csv
+```
+
+The live demo has an **Any language** panel where you can paste a receipt's text in any of these
+languages and watch the parsing layer read it. That panel uses the rule engine; the six real
+receipts above run through the trained token model.
+
+### What is measured and what is not
+
+The model numbers in the table above come from real SROIE receipts, which are English and Malay.
+The multilingual layer is covered by unit tests (10 tests, `tests/test_multilingual.py`) and by the
+paste-a-receipt panel, not by a labelled multilingual receipt corpus: we did not have one, and we
+would rather say that than print an accuracy number we cannot stand behind. If you have receipts in
+your language, the honest next step is to label 50 of them and measure.
+
 ## How it works
 
 ```

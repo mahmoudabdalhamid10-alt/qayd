@@ -3,6 +3,11 @@ from __future__ import annotations
 
 import re
 
+try:  # package import
+    from . import normalize
+except ImportError:  # direct script import
+    import normalize
+
 CURRENCY = ("rm", "myr", "usd", "$", "egp", "le", "sr", "aed", "total", "amount")
 TOTAL_KEYWORDS = ("total", "jumlah", "grand", "amount", "net", "bayar", "tunai",
                   "cash", "round", "balance", "due", "subtotal", "sub-total")
@@ -13,7 +18,12 @@ NUM_RE = re.compile(r"^[^\d]*?(\d[\d,.\s]*\d|\d)[^\d]*$")
 
 
 def normalize_number(text: str) -> float | None:
-    """Parse '9.00', '1,234.50', '9,00', 'RM 9.60' into a float."""
+    """Parse an amount written in any language or digit system."""
+    return normalize.parse_amount(text)
+
+
+def _legacy_normalize_number(text: str) -> float | None:
+    """Kept for reference: the English/Malay-only parser qayd started with."""
     cleaned = re.sub(r"[^\d,.]", "", text)
     if not cleaned:
         return None
@@ -47,8 +57,8 @@ def line_text(row: list[dict]) -> str:
 
 
 def has_keyword(text: str) -> bool:
-    low = text.lower()
-    return any(k in low for k in TOTAL_KEYWORDS)
+    """True when the line carries a 'total' word in any supported language."""
+    return normalize.has_total_keyword(text)
 
 
 def candidates(tokens: list[dict]) -> list[dict]:

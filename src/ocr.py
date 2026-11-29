@@ -7,12 +7,17 @@ import subprocess
 import tempfile
 
 
-def tesseract_tokens(image_path: str, psm: int = 6) -> list[dict]:
-    """Return tokens: text, line index, left, top, width, height, confidence."""
+def tesseract_tokens(image_path: str, psm: int = 6, lang: str = "eng") -> list[dict]:
+    """Return tokens: text, line index, left, top, width, height, confidence.
+
+    ``lang`` is any Tesseract language string, e.g. "eng", "ara", "ara+eng",
+    "deu+eng+fra". Install the packs first: apt-get install
+    tesseract-ocr-ara tesseract-ocr-deu tesseract-ocr-fra ...
+    """
     with tempfile.TemporaryDirectory() as tmp:
         base = os.path.join(tmp, "out")
         subprocess.run(
-            ["tesseract", image_path, base, "--psm", str(psm), "tsv"],
+            ["tesseract", image_path, base, "-l", lang, "--psm", str(psm), "tsv"],
             check=True, capture_output=True, timeout=120,
         )
         tokens, line_keys = [], {}
