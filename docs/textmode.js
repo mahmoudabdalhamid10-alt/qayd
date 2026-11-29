@@ -53,9 +53,13 @@ const TM = (() => {
     return Number.isFinite(v) && v >= 0 && v < 1e7 ? v : null;
   }
 
+  // keywords are folded with the same normaliser as the receipt text, so
+  // "إجمالي" matches after the alef variants are folded to a plain alef
+  const KEYWORDS_FOLDED = KEYWORDS.map((k) => normalizeText(k).toLowerCase());
+
   function hasKeyword(line) {
     const low = normalizeText(line).toLowerCase();
-    return KEYWORDS.some((k) => low.includes(k));
+    return KEYWORDS_FOLDED.some((k) => low.includes(k));
   }
 
   function detectCurrency(text) {
