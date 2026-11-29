@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>qayd: receipt to double-entry journal</title>
+<meta name="description" content="OCR a real receipt, extract the merchant, date and total with a trained token model, and get a balanced double-entry journal you can export." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">q</span>
+    <div><h1>qayd</h1><p>Receipt to double-entry journal</p></div>
+  </div>
+  <nav>
+    <a href="#how">How it works</a>
+    <a href="#journal">Journal</a>
+    <a id="sourceLink" href="https://github.com/mahmoudabdalhamid10-alt/qayd" target="_blank" rel="noopener">Source</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h2>A photographed receipt becomes an accounting entry</h2>
+    <p>
+      Tesseract reads the receipt, a trained token model picks the real total out of every number on the
+      page, and the ledger rules turn it into a balanced journal you can export to CSV. Pick a receipt
+      below: all six are real receipts from the SROIE dataset, and the model runs in your browser.
+    </p>
+    <div class="pills" id="stats"></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><h3>Pick a receipt</h3><span class="muted">real receipts, held out from training</span></div>
+    <div class="strip" id="strip"></div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <div class="card-head"><h3>Receipt</h3><span class="muted" id="receiptName"></span></div>
+      <img id="receiptImage" class="receipt" alt="receipt" />
+      <details><summary>OCR text</summary><pre id="ocrText"></pre></details>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>Extracted</h3><span class="muted" id="confidence"></span></div>
+      <dl class="fields">
+        <dt>Merchant</dt><dd id="merchant"></dd>
+        <dt>Date</dt><dd id="date"></dd>
+        <dt>Total</dt><dd class="big" id="total"></dd>
+        <dt>Expense account</dt><dd id="account"></dd>
+        <dt>Why this account</dt><dd class="muted" id="accountWhy"></dd>
+      </dl>
+      <p class="fineprint" id="expected"></p>
+    </div>
+  </section>
+
+  <section class="card" id="journal">
+    <div class="card-head">
+      <h3>Journal entry</h3>
+      <button id="csv" class="button">Download CSV</button>
+    </div>
+    <table>
+      <thead><tr><th>Account</th><th>Name</th><th>Debit</th><th>Credit</th></tr></thead>
+      <tbody id="journalRows"></tbody>
+    </table>
+    <p class="fineprint">
+      Double entry: the expense is debited, input tax is debited when the receipt prints it, and cash is
+      credited for the same total. Account codes follow a standard Egyptian chart-of-accounts shape.
+    </p>
+  </section>
+
+  <section class="card" id="how">
+    <div class="card-head"><h3>How it works</h3></div>
+    <ol class="steps">
+      <li><strong>OCR.</strong> Tesseract, page-segmentation mode 6, gives every word a position.</li>
+      <li><strong>Candidates.</strong> Every number on the receipt becomes a candidate with 15 features: value rank, position, font size, distance to a "total" keyword, currency marks.</li>
+      <li><strong>Model.</strong> A logistic model trained on 100 receipts scores each candidate; the highest score wins. It beats a keyword regex by a wide margin.</li>
+      <li><strong>Ledger.</strong> Merchant keywords pick the expense account, an explicit GST/SST line is split out as input tax, and the entry is written as balanced debits and credits.</li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>
+      Receipts and field labels: SROIE (ICDAR 2019 Robust Reading Challenge on Scanned Receipts),
+      160 receipts. Portfolio project; a production build needs your own receipts, a chart of accounts,
+      and a review step before anything is posted.
+    </p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8468 @@
+[
+ {
+  "id": "128",
+  "tokens": [
+   {
+    "text": "218",
+    "line": 0,
+    "left": 85,
+    "top": 44,
+    "width": 98,
+    "height": 45,
+    "conf": 92.0
+   },
+   {
+    "text": "OD",
+    "line": 0,
+    "left": 211,
+    "top": 37,
+    "width": 61,
+    "height": 31,
+    "conf": 41.0
+   },
+   {
+    "text": "O|.4",
+    "line": 0,
+    "left": 310,
+    "top": 26,
+    "width": 90,
+    "height": 62,
+    "conf": 26.0
+   },
+   {
+    "text": "Bg",
+    "line": 0,
+    "left": 477,
+    "top": 61,
+    "width": 38,
+    "height": 24,
+    "conf": 24.0
+   },
+   {
+    "text": "\u2018",
+    "line": 0,
+    "left": 599,
+    "top": 52,
+    "width": 4,
+    "height": 7,
+    "conf": 90.0
+   },
+   {
+    "text": ".",
+    "line": 0,
+    "left": 659,
+    "top": 79,
+    "width": 4,
+    "height": 7,
+    "conf": 0.0
+   },
+   {
+    "text": "\u2018",
+    "line": 0,
+    "left": 701,
+    "top": 47,
+    "width": 5,
+    "height": 6,
+    "conf": 35.0
+   },
+   {
+    "text": "SYARIKAT",
+    "line": 1,
+    "left": 100,
+    "top": 218,
+    "width": 225,
+    "height": 35,
+    "conf": 91.0
+   },
+   {
+    "text": "PERNIAGAAN",
+    "line": 1,
+    "left": 343,
+    "top": 218,
+    "width": 292,
+    "height": 35,
+    "conf": 91.0
+   },
+   {
+    "text": "GIN",
+    "line": 1,
+    "left": 653,
+    "top": 218,
+    "width": 75,
+    "height": 35,
+    "conf": 94.0
+   },
+   {
+    "text": "KEE",
+    "line": 1,
+    "left": 747,
+    "top": 218,
+    "width": 89,
+    "height": 35,
+    "conf": 96.0
+   },
+   {
+    "text": "(81109-A)",
+    "line": 2,
+    "left": 393,
+    "top": 275,
+    "width": 150,
+    "height": 33,
+    "conf": 92.0
+   },
+   {
+    "text": "NO",
+    "line": 3,
+    "left": 251,
+    "top": 321,
+    "width": 48,
+    "height": 27,
+    "conf": 95.0
+   },
+   {
+    "text": "290,",
+    "line": 3,
+    "left": 311,
+    "top": 321,
+    "width": 61,
+    "height": 28,
+    "conf": 65.0
+   },
+   {
+    "text": "JALAN",
+    "line": 3,
+    "left": 386,
+    "top": 321,
+    "width": 101,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "AIR",
+    "line": 3,
+    "left": 499,
+    "top": 321,
+    "width": 54,
+    "height": 27,
+    "conf": 93.0
+   },
+   {
+    "text": "PANAS,",
+    "line": 3,
+    "left": 567,
+    "top": 321,
+    "width": 116,
+    "height": 29,
+    "conf": 49.0
+   },
+   {
+    "text": "SETAPAK,",
+    "line": 4,
+    "left": 389,
+    "top": 367,
+    "width": 157,
+    "height": 28,
+    "conf": 91.0
+   },
+   {
+    "text": "53200,",
+    "line": 5,
+    "left": 277,
+    "top": 415,
+    "width": 100,
+    "height": 30,
+    "conf": 13.0
+   },
+   {
+    "text": "KUALA",
+    "line": 5,
+    "left": 391,
+    "top": 415,
+    "width": 108,
+    "height": 28,
+    "conf": 89.0
+   },
+   {
+    "text": "LUMPUR.",
+    "line": 5,
+    "left": 511,
+    "top": 415,
+    "width": 147,
+    "height": 28,
+    "conf": 84.0
+   },
+   {
+    "text": "TEL",
+    "line": 6,
+    "left": 324,
+    "top": 460,
+    "width": 59,
+    "height": 28,
+    "conf": 92.0
+   },
+   {
+    "text": ":",
+    "line": 6,
+    "left": 396,
+    "top": 466,
+    "width": 3,
+    "height": 21,
+    "conf": 90.0
+   },
+   {
+    "text": "03-40210276",
+    "line": 6,
+    "left": 412,
+    "top": 460,
+    "width": 201,
+    "height": 28,
+    "conf": 90.0
+   },
+   {
+    "text": "GST",
+    "line": 7,
+    "left": 285,
+    "top": 523,
+    "width": 66,
+    "height": 26,
+    "conf": 96.0
+   },
+   {
+    "text": "ID",
+    "line": 7,
+    "left": 365,
+    "top": 522,
+    "width": 30,
+    "height": 27,
+    "conf": 81.0
+   },
+   {
+    "text": ":",
+    "line": 7,
+    "left": 408,
+    "top": 545,
+    "width": 3,
+    "height": 3,
+    "conf": 86.0
+   },
+   {
+    "text": "000750673920",
+    "line": 7,
+    "left": 424,
+    "top": 522,
+    "width": 227,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "SIMPLIFIED",
+    "line": 8,
+    "left": 243,
+    "top": 572,
+    "width": 205,
+    "height": 28,
+    "conf": 95.0
+   },
+   {
+    "text": "TAX",
+    "line": 8,
+    "left": 461,
+    "top": 572,
+    "width": 69,
+    "height": 28,
+    "conf": 95.0
+   },
+   {
+    "text": "INVOICE",
+    "line": 8,
+    "left": 545,
+    "top": 572,
+    "width": 148,
+    "height": 28,
+    "conf": 95.0
+   },
+   {
+    "text": "CASH",
+    "line": 9,
+    "left": 41,
+    "top": 635,
+    "width": 169,
+    "height": 51,
+    "conf": 58.0
+   },
+   {
+    "text": "Doc",
+    "line": 10,
+    "left": 55,
+    "top": 698,
+    "width": 58,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "No",
+    "line": 10,
+    "left": 126,
+    "top": 698,
+    "width": 40,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": ":",
+    "line": 10,
+    "left": 273,
+    "top": 705,
+    "width": 2,
+    "height": 20,
+    "conf": 0.0
+   },
+   {
+    "text": "C$00013066",
+    "line": 10,
+    "left": 303,
+    "top": 697,
+    "width": 197,
+    "height": 28,
+    "conf": 70.0
+   },
+   {
+    "text": "Date:",
+    "line": 10,
+    "left": 570,
+    "top": 697,
+    "width": 75,
+    "height": 28,
+    "conf": 89.0
+   },
+   {
+    "text": "31/01/2018",
+    "line": 10,
+    "left": 673,
+    "top": 697,
+    "width": 168,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "Cashier",
+    "line": 11,
+    "left": 54,
+    "top": 744,
+    "width": 115,
+    "height": 42,
+    "conf": 96.0
+   },
+   {
+    "text": "-",
+    "line": 11,
+    "left": 271,
+    "top": 771,
+    "width": 2,
+    "height": 2,
+    "conf": 0.0
+   },
+   {
+    "text": "USER",
+    "line": 11,
+    "left": 305,
+    "top": 749,
+    "width": 88,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "Time:",
+    "line": 11,
+    "left": 567,
+    "top": 745,
+    "width": 78,
+    "height": 28,
+    "conf": 88.0
+   },
+   {
+    "text": "11:33:00",
+    "line": 11,
+    "left": 676,
+    "top": 745,
+    "width": 127,
+    "height": 28,
+    "conf": 79.0
+   },
+   {
+    "text": "|",
+    "line": 11,
+    "left": 931,
+    "top": 776,
+    "width": 1,
+    "height": 23,
+    "conf": 57.0
+   },
+   {
+    "text": "\u2014",
+    "line": 12,
+    "left": 0,
+    "top": 789,
+    "width": 1,
+    "height": 9,
+    "conf": 0.0
+   },
+   {
+    "text": "Galesperson",
+    "line": 12,
+    "left": 55,
+    "top": 798,
+    "width": 184,
+    "height": 34,
+    "conf": 12.0
+   },
+   {
+    "text": "-",
+    "line": 12,
+    "left": 272,
+    "top": 804,
+    "width": 3,
+    "height": 20,
+    "conf": 12.0
+   },
+   {
+    "text": "Ref.",
+    "line": 12,
+    "left": 567,
+    "top": 796,
+    "width": 75,
+    "height": 28,
+    "conf": 91.0
+   },
+   {
+    "text": ";",
+    "line": 12,
+    "left": 626,
+    "top": 784,
+    "width": 18,
+    "height": 51,
+    "conf": 71.0
+   },
+   {
+    "text": "item",
+    "line": 13,
+    "left": 29,
+    "top": 882,
+    "width": 103,
+    "height": 57,
+    "conf": 39.0
+   },
+   {
+    "text": "ty,",
+    "line": 13,
+    "left": 347,
+    "top": 882,
+    "width": 69,
+    "height": 57,
+    "conf": 44.0
+   },
+   {
+    "text": "S/Price",
+    "line": 13,
+    "left": 461,
+    "top": 882,
+    "width": 139,
+    "height": 57,
+    "conf": 13.0
+   },
+   {
+    "text": "Amount",
+    "line": 13,
+    "left": 618,
+    "top": 882,
+    "width": 153,
+    "height": 57,
+    "conf": 51.0
+   },
+   {
+    "text": "Tax_",
+    "line": 13,
+    "left": 789,
+    "top": 882,
+    "width": 100,
+    "height": 57,
+    "conf": 57.0
+   },
+   {
+    "text": "1701",
+    "line": 14,
+    "left": 57,
+    "top": 934,
+    "width": 67,
+    "height": 26,
+    "conf": 96.0
+   },
+   {
+    "text": "5",
+    "line": 14,
+    "left": 370,
+    "top": 934,
+    "width": 16,
+    "height": 25,
+    "conf": 90.0
+   },
+   {
+    "text": "6.36",
+    "line": 14,
+    "left": 500,
+    "top": 934,
+    "width": 64,
+    "height": 26,
+    "conf": 95.0
+   },
+   {
+    "text": "31.80",
+    "line": 14,
+    "left": 682,
+    "top": 934,
+    "width": 83,
+    "height": 26,
+    "conf": 92.0
+   },
+   {
+    "text": "SR",
+    "line": 14,
+    "left": 816,
+    "top": 934,
+    "width": 41,
+    "height": 26,
+    "conf": 94.0
+   },
+   {
+    "text": "6/8",
+    "line": 15,
+    "left": 53,
+    "top": 982,
+    "width": 45,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "BATU",
+    "line": 15,
+    "left": 111,
+    "top": 982,
+    "width": 85,
+    "height": 27,
+    "conf": 95.0
+   },
+   {
+    "text": "(BAG)",
+    "line": 15,
+    "left": 209,
+    "top": 982,
+    "width": 91,
+    "height": 32,
+    "conf": 95.0
+   },
+   {
+    "text": "2167",
+    "line": 16,
+    "left": 55,
+    "top": 1029,
+    "width": 72,
+    "height": 45,
+    "conf": 96.0
+   },
+   {
+    "text": "1",
+    "line": 16,
+    "left": 374,
+    "top": 1036,
+    "width": 7,
+    "height": 26,
+    "conf": 83.0
+   },
+   {
+    "text": "50.88",
+    "line": 16,
+    "left": 492,
+    "top": 1029,
+    "width": 82,
+    "height": 45,
+    "conf": 96.0
+   },
+   {
+    "text": "50.88",
+    "line": 16,
+    "left": 682,
+    "top": 1035,
+    "width": 83,
+    "height": 27,
+    "conf": 91.0
+   },
+   {
+    "text": "SR",
+    "line": 16,
+    "left": 815,
+    "top": 1035,
+    "width": 42,
+    "height": 27,
+    "conf": 91.0
+   },
+   {
+    "text": "\u2014",
+    "line": 17,
+    "left": 0,
+    "top": 1091,
+    "width": 1,
+    "height": 3,
+    "conf": 0.0
+   },
+   {
+    "text": "4.5KG",
+    "line": 17,
+    "left": 54,
+    "top": 1084,
+    "width": 93,
+    "height": 27,
+    "conf": 80.0
+   },
+   {
+    "text": "RENDEROC",
+    "line": 17,
+    "left": 160,
+    "top": 1084,
+    "width": 191,
+    "height": 27,
+    "conf": 90.0
+   },
+   {
+    "text": "PLUG",
+    "line": 17,
+    "left": 365,
+    "top": 1084,
+    "width": 88,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "|",
+    "line": 17,
+    "left": 923,
+    "top": 1078,
+    "width": 8,
+    "height": 44,
+    "conf": 69.0
+   },
+   {
+    "text": "\u201cTotalQty",
+    "line": 18,
+    "left": 41,
+    "top": 1125,
+    "width": 367,
+    "height": 40,
+    "conf": 15.0
+   },
+   {
+    "text": "~=6",
+    "line": 18,
+    "left": 310,
+    "top": 1121,
+    "width": 79,
+    "height": 49,
+    "conf": 0.0
+   },
+   {
+    "text": "~\u2014<\u201c<i\u2018;O#*;\u00abz",
+    "line": 18,
+    "left": 445,
+    "top": 1121,
+    "width": 238,
+    "height": 49,
+    "conf": 0.0
+   },
+   {
+    "text": "2B",
+    "line": 18,
+    "left": 682,
+    "top": 1126,
+    "width": 126,
+    "height": 32,
+    "conf": 11.0
+   },
+   {
+    "text": "Total",
+    "line": 19,
+    "left": 146,
+    "top": 1204,
+    "width": 69,
+    "height": 25,
+    "conf": 96.0
+   },
+   {
+    "text": "Sales",
+    "line": 19,
+    "left": 228,
+    "top": 1204,
+    "width": 79,
+    "height": 25,
+    "conf": 96.0
+   },
+   {
+    "text": "(Excluding",
+    "line": 19,
+    "left": 319,
+    "top": 1204,
+    "width": 149,
+    "height": 34,
+    "conf": 96.0
+   },
+   {
+    "text": "GST)",
+    "line": 19,
+    "left": 480,
+    "top": 1203,
+    "width": 78,
+    "height": 33,
+    "conf": 88.0
+   },
+   {
+    "text": "-",
+    "line": 19,
+    "left": 587,
+    "top": 1210,
+    "width": 2,
+    "height": 2,
+    "conf": 0.0
+   },
+   {
+    "text": "78.00",
+    "line": 19,
+    "left": 681,
+    "top": 1203,
+    "width": 82,
+    "height": 26,
+    "conf": 96.0
+   },
+   {
+    "text": "@",
+    "line": 20,
+    "left": 27,
+    "top": 1220,
+    "width": 72,
+    "height": 75,
+    "conf": 70.0
+   },
+   {
+    "text": "Discount",
+    "line": 20,
+    "left": 430,
+    "top": 1257,
+    "width": 128,
+    "height": 27,
+    "conf": 89.0
+   },
+   {
+    "text": ":",
+    "line": 20,
+    "left": 587,
+    "top": 1263,
+    "width": 2,
+    "height": 2,
+    "conf": 10.0
+   },
+   {
+    "text": "0.00",
+    "line": 20,
+    "left": 700,
+    "top": 1253,
+    "width": 63,
+    "height": 46,
+    "conf": 94.0
+   },
+   {
+    "text": "Total",
+    "line": 21,
+    "left": 409,
+    "top": 1311,
+    "width": 71,
+    "height": 25,
+    "conf": 21.0
+   },
+   {
+    "text": "GST",
+    "line": 21,
+    "left": 492,
+    "top": 1311,
+    "width": 65,
+    "height": 25,
+    "conf": 21.0
+   },
+   {
+    "text": "-",
+    "line": 21,
+    "left": 586,
+    "top": 1317,
+    "width": 3,
+    "height": 3,
+    "conf": 32.0
+   },
+   {
+    "text": "4.68",
+    "line": 21,
+    "left": 700,
+    "top": 1311,
+    "width": 63,
+    "height": 26,
+    "conf": 94.0
+   },
+   {
+    "text": "Rounding",
+    "line": 22,
+    "left": 421,
+    "top": 1365,
+    "width": 136,
+    "height": 34,
+    "conf": 93.0
+   },
+   {
+    "text": "\u00a9",
+    "line": 22,
+    "left": 587,
+    "top": 1373,
+    "width": 2,
+    "height": 2,
+    "conf": 27.0
+   },
+   {
+    "text": "0.00",
+    "line": 22,
+    "left": 700,
+    "top": 1365,
+    "width": 63,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "Total",
+    "line": 23,
+    "left": 78,
+    "top": 1428,
+    "width": 79,
+    "height": 26,
+    "conf": 96.0
+   },
+   {
+    "text": "Sales",
+    "line": 23,
+    "left": 171,
+    "top": 1427,
+    "width": 86,
+    "height": 27,
+    "conf": 95.0
+   },
+   {
+    "text": "(Inclusive",
+    "line": 23,
+    "left": 269,
+    "top": 1428,
+    "width": 158,
+    "height": 33,
+    "conf": 95.0
+   },
+   {
+    "text": "of",
+    "line": 23,
+    "left": 439,
+    "top": 1427,
+    "width": 30,
+    "height": 27,
+    "conf": 95.0
+   },
+   {
+    "text": "GST)",
+    "line": 23,
+    "left": 480,
+    "top": 1427,
+    "width": 80,
+    "height": 33,
+    "conf": 93.0
+   },
+   {
+    "text": ":",
+    "line": 23,
+    "left": 586,
+    "top": 1437,
+    "width": 4,
+    "height": 18,
+    "conf": 82.0
+   },
+   {
+    "text": "82.68",
+    "line": 23,
+    "left": 681,
+    "top": 1427,
+    "width": 82,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "CASH",
+    "line": 24,
+    "left": 464,
+    "top": 1486,
+    "width": 93,
+    "height": 25,
+    "conf": 93.0
+   },
+   {
+    "text": ":",
+    "line": 24,
+    "left": 587,
+    "top": 1493,
+    "width": 3,
+    "height": 17,
+    "conf": 92.0
+   },
+   {
+    "text": "82.68",
+    "line": 24,
+    "left": 681,
+    "top": 1483,
+    "width": 82,
+    "height": 26,
+    "conf": 96.0
+   },
+   {
+    "text": "Change",
+    "line": 25,
+    "left": 434,
+    "top": 1534,
+    "width": 126,
+    "height": 34,
+    "conf": 92.0
+   },
+   {
+    "text": ":",
+    "line": 25,
+    "left": 551,
+    "top": 1530,
+    "width": 37,
+    "height": 43,
+    "conf": 92.0
+   },
+   {
+    "text": "0.00",
+    "line": 25,
+    "left": 700,
+    "top": 1534,
+    "width": 63,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "GSTSUMMARY",
+    "line": 26,
+    "left": 113,
+    "top": 1622,
+    "width": 284,
+    "height": 37,
+    "conf": 13.0
+   },
+   {
+    "text": "\u2014\u201d",
+    "line": 26,
+    "left": 571,
+    "top": 1621,
+    "width": 252,
+    "height": 3,
+    "conf": 13.0
+   },
+   {
+    "text": "Tax",
+    "line": 27,
+    "left": 121,
+    "top": 1691,
+    "width": 60,
+    "height": 48,
+    "conf": 96.0
+   },
+   {
+    "text": "Code",
+    "line": 27,
+    "left": 181,
+    "top": 1691,
+    "width": 92,
+    "height": 48,
+    "conf": 95.0
+   },
+   {
+    "text": "\u2018hs",
+    "line": 27,
+    "left": 346,
+    "top": 1691,
+    "width": 34,
+    "height": 49,
+    "conf": 36.0
+   },
+   {
+    "text": "Amt(RM)",
+    "line": 27,
+    "left": 467,
+    "top": 1694,
+    "width": 150,
+    "height": 34,
+    "conf": 89.0
+   },
+   {
+    "text": "Tax",
+    "line": 27,
+    "left": 658,
+    "top": 1690,
+    "width": 80,
+    "height": 50,
+    "conf": 0.0
+   },
+   {
+    "text": "(RM)",
+    "line": 27,
+    "left": 738,
+    "top": 1690,
+    "width": 84,
+    "height": 50,
+    "conf": 0.0
+   },
+   {
+    "text": "SR",
+    "line": 28,
+    "left": 124,
+    "top": 1736,
+    "width": 47,
+    "height": 28,
+    "conf": 95.0
+   },
+   {
+    "text": "6",
+    "line": 28,
+    "left": 364,
+    "top": 1736,
+    "width": 17,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "78.00",
+    "line": 28,
+    "left": 526,
+    "top": 1736,
+    "width": 90,
+    "height": 28,
+    "conf": 95.0
+   },
+   {
+    "text": "4.68",
+    "line": 28,
+    "left": 753,
+    "top": 1736,
+    "width": 69,
+    "height": 28,
+    "conf": 80.0
+   },
+   {
+    "text": "Total",
+    "line": 29,
+    "left": 305,
+    "top": 1797,
+    "width": 82,
+    "height": 27,
+    "conf": 92.0
+   },
+   {
+    "text": ":",
+    "line": 29,
+    "left": 403,
+    "top": 1803,
+    "width": 5,
+    "height": 20,
+    "conf": 92.0
+   },
+   {
+    "text": "78.00",
+    "line": 29,
+    "left": 526,
+    "top": 1796,
+    "width": 90,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "4.68",
+    "line": 29,
+    "left": 751,
+    "top": 1797,
+    "width": 71,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "|",
+    "line": 30,
+    "left": 0,
+    "top": 1894,
+    "width": 2,
+    "height": 81,
+    "conf": 77.0
+   },
+   {
+    "text": "GOODS",
+    "line": 30,
+    "left": 106,
+    "top": 1895,
+    "width": 107,
+    "height": 24,
+    "conf": 96.0
+   },
+   {
+    "text": "SOLD",
+    "line": 30,
+    "left": 226,
+    "top": 1895,
+    "width": 76,
+    "height": 23,
+    "conf": 95.0
+   },
+   {
+    "text": "ARE",
+    "line": 30,
+    "left": 313,
+    "top": 1895,
+    "width": 55,
+    "height": 24,
+    "conf": 96.0
+   },
+   {
+    "text": "NOT",
+    "line": 30,
+    "left": 381,
+    "top": 1895,
+    "width": 58,
+    "height": 23,
+    "conf": 96.0
+   },
+   {
+    "text": "RETURNABLE,",
+    "line": 30,
+    "left": 452,
+    "top": 1894,
+    "width": 185,
+    "height": 25,
+    "conf": 85.0
+   },
+   {
+    "text": "THANK",
+    "line": 30,
+    "left": 657,
+    "top": 1894,
+    "width": 93,
+    "height": 24,
+    "conf": 95.0
+   },
+   {
+    "text": "YOU",
+    "line": 30,
+    "left": 761,
+    "top": 1895,
+    "width": 61,
+    "height": 23,
+    "conf": 95.0
+   }
+  ],
+  "text": "218 OD O|.4 Bg \u2018 . \u2018\nSYARIKAT PERNIAGAAN GIN KEE\n(81109-A)\nNO 290, JALAN AIR PANAS,\nSETAPAK,\n53200, KUALA LUMPUR.\nTEL : 03-40210276\nGST ID : 000750673920\nSIMPLIFIED TAX INVOICE\nCASH\nDoc No : C$00013066 Date: 31/01/2018\nCashier - USER Time: 11:33:00 |\n\u2014 Galesperson - Ref. ;\nitem ty, S/Price Amount Tax_\n1701 5 6.36 31.80 SR\n6/8 BATU (BAG)\n2167 1 50.88 50.88 SR\n\u2014 4.5KG RENDEROC PLUG |\n\u201cTotalQty ~=6 ~\u2014<\u201c<i\u2018;O#*;\u00abz 2B\nTotal Sales (Excluding GST) - 78.00\n@ Discount : 0.00\nTotal GST - 4.68\nRounding \u00a9 0.00\nTotal Sales (Inclusive of GST) : 82.68\nCASH : 82.68\nChange : 0.00\nGSTSUMMARY \u2014\u201d\nTax Code \u2018hs Amt(RM) Tax (RM)\nSR 6 78.00 4.68\nTotal : 78.00 4.68\n| GOODS SOLD ARE NOT RETURNABLE, THANK YOU",
+  "expected_total": 82.68,
+  "merchant": "SYARIKAT PERNIAGAAN GIN KEE",
+  "date": "2018-01-31",
+  "total": 82.68,
+  "confidence": 0.895,
+  "journal": {
+   "date": "2018-01-31",
+   "memo": "SYARIKAT PERNIAGAAN GIN KEE",
+   "lines": [
+    {
+     "account": "6900",
+     "name": "General expense",
+     "debit": 78.0,
+     "credit": 0.0
+    },
+    {
+     "account": "1400",
+     "name": "Input tax receivable",
+     "debit": 4.68,
+     "credit": 0.0
+    },
+    {
+     "account": "1010",
+     "name": "Cash on hand",
+     "debit": 0.0,
+     "credit": 82.68
+    }
+   ],
+   "balanced": true,
+   "classification": "no keyword matched, default account"
+  }
+ },
+ {
+  "id": "134",
+  "tokens": [
+   {
+    "text": "TRI",
+    "line": 0,
+    "left": 163,
+    "top": 365,
+    "width": 46,
+    "height": 31,
+    "conf": 90.0
+   },
+   {
+    "text": "SHAAS",
+    "line": 0,
+    "left": 228,
+    "top": 368,
+    "width": 82,
+    "height": 31,
+    "conf": 90.0
+   },
+   {
+    "text": "SDN",
+    "line": 0,
+    "left": 327,
+    "top": 371,
+    "width": 49,
+    "height": 31,
+    "conf": 59.0
+   },
+   {
+    "text": "BHD",
+    "line": 0,
+    "left": 392,
+    "top": 373,
+    "width": 48,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "(728515-M)",
+    "line": 0,
+    "left": 460,
+    "top": 370,
+    "width": 153,
+    "height": 47,
+    "conf": 88.0
+   },
+   {
+    "text": "MYDIN",
+    "line": 1,
+    "left": 243,
+    "top": 411,
+    "width": 81,
+    "height": 30,
+    "conf": 91.0
+   },
+   {
+    "text": "MART",
+    "line": 1,
+    "left": 341,
+    "top": 414,
+    "width": 64,
+    "height": 30,
+    "conf": 96.0
+   },
+   {
+    "text": "SRI",
+    "line": 1,
+    "left": 423,
+    "top": 416,
+    "width": 46,
+    "height": 30,
+    "conf": 92.0
+   },
+   {
+    "text": "MUDA",
+    "line": 1,
+    "left": 489,
+    "top": 418,
+    "width": 62,
+    "height": 30,
+    "conf": 92.0
+   },
+   {
+    "text": "4-20,",
+    "line": 2,
+    "left": 94,
+    "top": 447,
+    "width": 76,
+    "height": 36,
+    "conf": 94.0
+   },
+   {
+    "text": "Jalan",
+    "line": 2,
+    "left": 192,
+    "top": 451,
+    "width": 81,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "Ria",
+    "line": 2,
+    "left": 291,
+    "top": 454,
+    "width": 47,
+    "height": 29,
+    "conf": 95.0
+   },
+   {
+    "text": "25/62",
+    "line": 2,
+    "left": 357,
+    "top": 455,
+    "width": 80,
+    "height": 34,
+    "conf": 96.0
+   },
+   {
+    "text": "Taman",
+    "line": 2,
+    "left": 455,
+    "top": 458,
+    "width": 79,
+    "height": 31,
+    "conf": 94.0
+   },
+   {
+    "text": "Sri",
+    "line": 2,
+    "left": 552,
+    "top": 461,
+    "width": 43,
+    "height": 29,
+    "conf": 94.0
+   },
+   {
+    "text": "Muda",
+    "line": 2,
+    "left": 617,
+    "top": 461,
+    "width": 64,
+    "height": 31,
+    "conf": 81.0
+   },
+   {
+    "text": "Seksyen",
+    "line": 3,
+    "left": 92,
+    "top": 489,
+    "width": 114,
+    "height": 36,
+    "conf": 90.0
+   },
+   {
+    "text": "25,",
+    "line": 3,
+    "left": 225,
+    "top": 493,
+    "width": 43,
+    "height": 35,
+    "conf": 95.0
+   },
+   {
+    "text": "40400",
+    "line": 3,
+    "left": 291,
+    "top": 495,
+    "width": 79,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "Shah",
+    "line": 3,
+    "left": 389,
+    "top": 497,
+    "width": 63,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "Alam",
+    "line": 3,
+    "left": 470,
+    "top": 498,
+    "width": 63,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "Selangor",
+    "line": 3,
+    "left": 552,
+    "top": 501,
+    "width": 128,
+    "height": 35,
+    "conf": 89.0
+   },
+   {
+    "text": "Tel",
+    "line": 4,
+    "left": 93,
+    "top": 531,
+    "width": 42,
+    "height": 30,
+    "conf": 89.0
+   },
+   {
+    "text": ":",
+    "line": 4,
+    "left": 164,
+    "top": 542,
+    "width": 4,
+    "height": 20,
+    "conf": 66.0
+   },
+   {
+    "text": "03-51217970",
+    "line": 4,
+    "left": 191,
+    "top": 534,
+    "width": 178,
+    "height": 33,
+    "conf": 91.0
+   },
+   {
+    "text": "Fax",
+    "line": 4,
+    "left": 405,
+    "top": 540,
+    "width": 46,
+    "height": 29,
+    "conf": 93.0
+   },
+   {
+    "text": ";",
+    "line": 4,
+    "left": 475,
+    "top": 549,
+    "width": 5,
+    "height": 21,
+    "conf": 65.0
+   },
+   {
+    "text": "03-51218059",
+    "line": 4,
+    "left": 502,
+    "top": 542,
+    "width": 177,
+    "height": 31,
+    "conf": 92.0
+   },
+   {
+    "text": "GST",
+    "line": 5,
+    "left": 222,
+    "top": 577,
+    "width": 49,
+    "height": 30,
+    "conf": 95.0
+   },
+   {
+    "text": "ID:",
+    "line": 5,
+    "left": 290,
+    "top": 578,
+    "width": 43,
+    "height": 30,
+    "conf": 91.0
+   },
+   {
+    "text": "000429164592",
+    "line": 5,
+    "left": 354,
+    "top": 580,
+    "width": 196,
+    "height": 32,
+    "conf": 69.0
+   },
+   {
+    "text": "|",
+    "line": 6,
+    "left": 1,
+    "top": 680,
+    "width": 1,
+    "height": 3,
+    "conf": 50.0
+   },
+   {
+    "text": "RECEIPT",
+    "line": 6,
+    "left": 336,
+    "top": 662,
+    "width": 114,
+    "height": 30,
+    "conf": 93.0
+   },
+   {
+    "text": "Terminal;",
+    "line": 7,
+    "left": 41,
+    "top": 738,
+    "width": 139,
+    "height": 31,
+    "conf": 88.0
+   },
+   {
+    "text": "195",
+    "line": 7,
+    "left": 207,
+    "top": 741,
+    "width": 44,
+    "height": 29,
+    "conf": 93.0
+   },
+   {
+    "text": "-",
+    "line": 7,
+    "left": 271,
+    "top": 755,
+    "width": 11,
+    "height": 4,
+    "conf": 92.0
+   },
+   {
+    "text": "5505P0S011",
+    "line": 7,
+    "left": 303,
+    "top": 742,
+    "width": 157,
+    "height": 36,
+    "conf": 80.0
+   },
+   {
+    "text": "Trans",
+    "line": 8,
+    "left": 40,
+    "top": 780,
+    "width": 78,
+    "height": 29,
+    "conf": 93.0
+   },
+   {
+    "text": "#",
+    "line": 8,
+    "left": 137,
+    "top": 783,
+    "width": 14,
+    "height": 26,
+    "conf": 88.0
+   },
+   {
+    "text": ":",
+    "line": 8,
+    "left": 176,
+    "top": 790,
+    "width": 4,
+    "height": 19,
+    "conf": 44.0
+   },
+   {
+    "text": "322563",
+    "line": 8,
+    "left": 203,
+    "top": 782,
+    "width": 96,
+    "height": 30,
+    "conf": 95.0
+   },
+   {
+    "text": "fate",
+    "line": 9,
+    "left": 38,
+    "top": 820,
+    "width": 63,
+    "height": 29,
+    "conf": 88.0
+   },
+   {
+    "text": ":",
+    "line": 9,
+    "left": 175,
+    "top": 831,
+    "width": 5,
+    "height": 19,
+    "conf": 55.0
+   },
+   {
+    "text": "10/08/2017",
+    "line": 9,
+    "left": 206,
+    "top": 822,
+    "width": 158,
+    "height": 33,
+    "conf": 93.0
+   },
+   {
+    "text": "03:26:21PM",
+    "line": 9,
+    "left": 383,
+    "top": 824,
+    "width": 161,
+    "height": 29,
+    "conf": 90.0
+   },
+   {
+    "text": "Cashier",
+    "line": 10,
+    "left": 37,
+    "top": 861,
+    "width": 112,
+    "height": 29,
+    "conf": 92.0
+   },
+   {
+    "text": ":",
+    "line": 10,
+    "left": 174,
+    "top": 871,
+    "width": 5,
+    "height": 20,
+    "conf": 90.0
+   },
+   {
+    "text": "CH107004",
+    "line": 10,
+    "left": 202,
+    "top": 863,
+    "width": 130,
+    "height": 29,
+    "conf": 88.0
+   },
+   {
+    "text": "HSM",
+    "line": 11,
+    "left": 201,
+    "top": 903,
+    "width": 47,
+    "height": 28,
+    "conf": 77.0
+   },
+   {
+    "text": "-",
+    "line": 11,
+    "left": 269,
+    "top": 917,
+    "width": 11,
+    "height": 4,
+    "conf": 77.0
+   },
+   {
+    "text": "ALMIDAH",
+    "line": 11,
+    "left": 300,
+    "top": 904,
+    "width": 112,
+    "height": 28,
+    "conf": 92.0
+   },
+   {
+    "text": "PARTNER",
+    "line": 12,
+    "left": 36,
+    "top": 983,
+    "width": 112,
+    "height": 29,
+    "conf": 62.0
+   },
+   {
+    "text": "E/LOPE",
+    "line": 12,
+    "left": 169,
+    "top": 983,
+    "width": 94,
+    "height": 33,
+    "conf": 90.0
+   },
+   {
+    "text": "4.5INX9.5IN",
+    "line": 12,
+    "left": 283,
+    "top": 984,
+    "width": 178,
+    "height": 28,
+    "conf": 75.0
+   },
+   {
+    "text": "N42g2",
+    "line": 12,
+    "left": 479,
+    "top": 983,
+    "width": 80,
+    "height": 48,
+    "conf": 33.0
+   },
+   {
+    "text": "EA",
+    "line": 12,
+    "left": 578,
+    "top": 984,
+    "width": 30,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "oS",
+    "line": 12,
+    "left": 709,
+    "top": 983,
+    "width": 12,
+    "height": 28,
+    "conf": 0.0
+   },
+   {
+    "text": "3555023304662",
+    "line": 13,
+    "left": 38,
+    "top": 1020,
+    "width": 209,
+    "height": 42,
+    "conf": 87.0
+   },
+   {
+    "text": "2k",
+    "line": 13,
+    "left": 364,
+    "top": 1024,
+    "width": 79,
+    "height": 28,
+    "conf": 39.0
+   },
+   {
+    "text": "2.60",
+    "line": 13,
+    "left": 512,
+    "top": 1024,
+    "width": 61,
+    "height": 28,
+    "conf": 80.0
+   },
+   {
+    "text": "5.20",
+    "line": 13,
+    "left": 660,
+    "top": 1023,
+    "width": 64,
+    "height": 29,
+    "conf": 96.0
+   },
+   {
+    "text": "PLASTIC",
+    "line": 14,
+    "left": 35,
+    "top": 1064,
+    "width": 112,
+    "height": 28,
+    "conf": 95.0
+   },
+   {
+    "text": "BAG",
+    "line": 14,
+    "left": 166,
+    "top": 1064,
+    "width": 47,
+    "height": 28,
+    "conf": 93.0
+   },
+   {
+    "text": "RMO,20",
+    "line": 14,
+    "left": 232,
+    "top": 1064,
+    "width": 96,
+    "height": 29,
+    "conf": 64.0
+   },
+   {
+    "text": "EA",
+    "line": 14,
+    "left": 578,
+    "top": 1064,
+    "width": 29,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "io",
+    "line": 14,
+    "left": 699,
+    "top": 1063,
+    "width": 25,
+    "height": 28,
+    "conf": 35.0
+   },
+   {
+    "text": "2301000017984",
+    "line": 15,
+    "left": 35,
+    "top": 1099,
+    "width": 211,
+    "height": 33,
+    "conf": 76.0
+   },
+   {
+    "text": "|",
+    "line": 15,
+    "left": 366,
+    "top": 1105,
+    "width": 7,
+    "height": 26,
+    "conf": 51.0
+   },
+   {
+    "text": "0.20",
+    "line": 15,
+    "left": 511,
+    "top": 1100,
+    "width": 61,
+    "height": 41,
+    "conf": 94.0
+   },
+   {
+    "text": "0.20",
+    "line": 15,
+    "left": 659,
+    "top": 1098,
+    "width": 65,
+    "height": 42,
+    "conf": 94.0
+   },
+   {
+    "text": ":",
+    "line": 15,
+    "left": 845,
+    "top": 1131,
+    "width": 4,
+    "height": 2,
+    "conf": 43.0
+   },
+   {
+    "text": "TEN",
+    "line": 16,
+    "left": 36,
+    "top": 1144,
+    "width": 44,
+    "height": 28,
+    "conf": 90.0
+   },
+   {
+    "text": "Q",
+    "line": 16,
+    "left": 99,
+    "top": 1145,
+    "width": 15,
+    "height": 27,
+    "conf": 61.0
+   },
+   {
+    "text": "E/LOPE",
+    "line": 16,
+    "left": 134,
+    "top": 1143,
+    "width": 95,
+    "height": 33,
+    "conf": 89.0
+   },
+   {
+    "text": "ISINXIQIN",
+    "line": 16,
+    "left": 251,
+    "top": 1144,
+    "width": 142,
+    "height": 28,
+    "conf": 43.0
+   },
+   {
+    "text": "TQ-S1015",
+    "line": 16,
+    "left": 412,
+    "top": 1144,
+    "width": 129,
+    "height": 29,
+    "conf": 86.0
+   },
+   {
+    "text": "EA",
+    "line": 16,
+    "left": 577,
+    "top": 1143,
+    "width": 30,
+    "height": 28,
+    "conf": 94.0
+   },
+   {
+    "text": "9",
+    "line": 16,
+    "left": 699,
+    "top": 1142,
+    "width": 25,
+    "height": 27,
+    "conf": 57.0
+   },
+   {
+    "text": "9555023307724",
+    "line": 17,
+    "left": 34,
+    "top": 1180,
+    "width": 211,
+    "height": 41,
+    "conf": 77.0
+   },
+   {
+    "text": "2",
+    "line": 17,
+    "left": 363,
+    "top": 1184,
+    "width": 14,
+    "height": 27,
+    "conf": 73.0
+   },
+   {
+    "text": "2.50",
+    "line": 17,
+    "left": 511,
+    "top": 1183,
+    "width": 63,
+    "height": 28,
+    "conf": 93.0
+   },
+   {
+    "text": "9.00",
+    "line": 17,
+    "left": 659,
+    "top": 1181,
+    "width": 65,
+    "height": 29,
+    "conf": 89.0
+   },
+   {
+    "text": "UMGE",
+    "line": 18,
+    "left": 33,
+    "top": 1224,
+    "width": 63,
+    "height": 28,
+    "conf": 48.0
+   },
+   {
+    "text": "S/NT",
+    "line": 18,
+    "left": 115,
+    "top": 1224,
+    "width": 63,
+    "height": 31,
+    "conf": 90.0
+   },
+   {
+    "text": "100NX7SM,",
+    "line": 18,
+    "left": 201,
+    "top": 1223,
+    "width": 138,
+    "height": 32,
+    "conf": 29.0
+   },
+   {
+    "text": "N/GRN",
+    "line": 18,
+    "left": 363,
+    "top": 1222,
+    "width": 79,
+    "height": 39,
+    "conf": 88.0
+   },
+   {
+    "text": "EA",
+    "line": 18,
+    "left": 564,
+    "top": 1222,
+    "width": 43,
+    "height": 45,
+    "conf": 90.0
+   },
+   {
+    "text": "ao",
+    "line": 18,
+    "left": 698,
+    "top": 1221,
+    "width": 26,
+    "height": 27,
+    "conf": 23.0
+   },
+   {
+    "text": "9555495401722",
+    "line": 19,
+    "left": 34,
+    "top": 1252,
+    "width": 211,
+    "height": 51,
+    "conf": 94.0
+   },
+   {
+    "text": "1",
+    "line": 19,
+    "left": 366,
+    "top": 1263,
+    "width": 6,
+    "height": 28,
+    "conf": 54.0
+   },
+   {
+    "text": "*",
+    "line": 19,
+    "left": 428,
+    "top": 1266,
+    "width": 14,
+    "height": 20,
+    "conf": 54.0
+   },
+   {
+    "text": "3.00",
+    "line": 19,
+    "left": 510,
+    "top": 1262,
+    "width": 64,
+    "height": 28,
+    "conf": 94.0
+   },
+   {
+    "text": "3.00",
+    "line": 19,
+    "left": 659,
+    "top": 1260,
+    "width": 65,
+    "height": 28,
+    "conf": 93.0
+   },
+   {
+    "text": "UMOE",
+    "line": 20,
+    "left": 33,
+    "top": 1304,
+    "width": 63,
+    "height": 28,
+    "conf": 64.0
+   },
+   {
+    "text": "S/NT",
+    "line": 20,
+    "left": 115,
+    "top": 1302,
+    "width": 63,
+    "height": 33,
+    "conf": 88.0
+   },
+   {
+    "text": "1COMX75M,",
+    "line": 20,
+    "left": 201,
+    "top": 1303,
+    "width": 137,
+    "height": 30,
+    "conf": 47.0
+   },
+   {
+    "text": "N/YLW",
+    "line": 20,
+    "left": 363,
+    "top": 1302,
+    "width": 79,
+    "height": 32,
+    "conf": 77.0
+   },
+   {
+    "text": "EA",
+    "line": 20,
+    "left": 577,
+    "top": 1302,
+    "width": 29,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "eS",
+    "line": 20,
+    "left": 699,
+    "top": 1300,
+    "width": 25,
+    "height": 28,
+    "conf": 15.0
+   },
+   {
+    "text": "5555495460905",
+    "line": 21,
+    "left": 33,
+    "top": 1339,
+    "width": 206,
+    "height": 42,
+    "conf": 54.0
+   },
+   {
+    "text": "ees",
+    "line": 21,
+    "left": 364,
+    "top": 1344,
+    "width": 77,
+    "height": 27,
+    "conf": 26.0
+   },
+   {
+    "text": "3.00",
+    "line": 21,
+    "left": 510,
+    "top": 1341,
+    "width": 64,
+    "height": 29,
+    "conf": 89.0
+   },
+   {
+    "text": "3.00",
+    "line": 21,
+    "left": 659,
+    "top": 1336,
+    "width": 65,
+    "height": 41,
+    "conf": 96.0
+   },
+   {
+    "text": "UNGE",
+    "line": 22,
+    "left": 32,
+    "top": 1384,
+    "width": 63,
+    "height": 27,
+    "conf": 67.0
+   },
+   {
+    "text": "S/NT",
+    "line": 22,
+    "left": 114,
+    "top": 1383,
+    "width": 64,
+    "height": 31,
+    "conf": 88.0
+   },
+   {
+    "text": "SOMX38M,",
+    "line": 22,
+    "left": 196,
+    "top": 1383,
+    "width": 125,
+    "height": 30,
+    "conf": 90.0
+   },
+   {
+    "text": "N/YLW",
+    "line": 22,
+    "left": 346,
+    "top": 1382,
+    "width": 79,
+    "height": 30,
+    "conf": 76.0
+   },
+   {
+    "text": "EA",
+    "line": 22,
+    "left": 577,
+    "top": 1381,
+    "width": 30,
+    "height": 27,
+    "conf": 95.0
+   },
+   {
+    "text": "-",
+    "line": 22,
+    "left": 698,
+    "top": 1380,
+    "width": 26,
+    "height": 66,
+    "conf": 0.0
+   },
+   {
+    "text": "4255495400961",
+    "line": 23,
+    "left": 32,
+    "top": 1418,
+    "width": 207,
+    "height": 44,
+    "conf": 71.0
+   },
+   {
+    "text": "]",
+    "line": 23,
+    "left": 365,
+    "top": 1423,
+    "width": 6,
+    "height": 25,
+    "conf": 90.0
+   },
+   {
+    "text": "at",
+    "line": 23,
+    "left": 396,
+    "top": 1424,
+    "width": 45,
+    "height": 40,
+    "conf": 52.0
+   },
+   {
+    "text": "2.50",
+    "line": 23,
+    "left": 510,
+    "top": 1416,
+    "width": 61,
+    "height": 41,
+    "conf": 89.0
+   },
+   {
+    "text": "en",
+    "line": 23,
+    "left": 659,
+    "top": 1419,
+    "width": 65,
+    "height": 67,
+    "conf": 18.0
+   },
+   {
+    "text": "\u2018MOE",
+    "line": 24,
+    "left": 31,
+    "top": 1462,
+    "width": 64,
+    "height": 28,
+    "conf": 38.0
+   },
+   {
+    "text": "S/NT-7SMNSOM,",
+    "line": 24,
+    "left": 113,
+    "top": 1461,
+    "width": 208,
+    "height": 44,
+    "conf": 0.0
+   },
+   {
+    "text": "N/PINK",
+    "line": 24,
+    "left": 345,
+    "top": 1459,
+    "width": 96,
+    "height": 33,
+    "conf": 69.0
+   },
+   {
+    "text": "EA",
+    "line": 24,
+    "left": 577,
+    "top": 1459,
+    "width": 29,
+    "height": 28,
+    "conf": 92.0
+   },
+   {
+    "text": "gs",
+    "line": 24,
+    "left": 693,
+    "top": 1479,
+    "width": 31,
+    "height": 46,
+    "conf": 6.0
+   },
+   {
+    "text": "SSS4ISADETA.,",
+    "line": 25,
+    "left": 31,
+    "top": 1492,
+    "width": 242,
+    "height": 69,
+    "conf": 0.0
+   },
+   {
+    "text": "ee",
+    "line": 25,
+    "left": 315,
+    "top": 1499,
+    "width": 258,
+    "height": 52,
+    "conf": 8.0
+   },
+   {
+    "text": "gE",
+    "line": 26,
+    "left": 49,
+    "top": 1552,
+    "width": 44,
+    "height": 15,
+    "conf": 9.0
+   },
+   {
+    "text": "ae",
+    "line": 26,
+    "left": 142,
+    "top": 1538,
+    "width": 71,
+    "height": 48,
+    "conf": 10.0
+   },
+   {
+    "text": "SARs",
+    "line": 26,
+    "left": 287,
+    "top": 1548,
+    "width": 86,
+    "height": 38,
+    "conf": 6.0
+   },
+   {
+    "text": "eee",
+    "line": 26,
+    "left": 393,
+    "top": 1553,
+    "width": 44,
+    "height": 4,
+    "conf": 28.0
+   },
+   {
+    "text": "ania",
+    "line": 26,
+    "left": 445,
+    "top": 1541,
+    "width": 43,
+    "height": 49,
+    "conf": 14.0
+   },
+   {
+    "text": "9",
+    "line": 26,
+    "left": 710,
+    "top": 1577,
+    "width": 15,
+    "height": 27,
+    "conf": 58.0
+   },
+   {
+    "text": "ae",
+    "line": 27,
+    "left": 92,
+    "top": 1580,
+    "width": 68,
+    "height": 68,
+    "conf": 13.0
+   },
+   {
+    "text": "ee",
+    "line": 27,
+    "left": 193,
+    "top": 1581,
+    "width": 39,
+    "height": 35,
+    "conf": 32.0
+   },
+   {
+    "text": "mG",
+    "line": 27,
+    "left": 643,
+    "top": 1617,
+    "width": 84,
+    "height": 28,
+    "conf": 14.0
+   },
+   {
+    "text": "ccurth",
+    "line": 28,
+    "left": 33,
+    "top": 1617,
+    "width": 108,
+    "height": 89,
+    "conf": 0.0
+   },
+   {
+    "text": "it",
+    "line": 28,
+    "left": 180,
+    "top": 1610,
+    "width": 60,
+    "height": 119,
+    "conf": 30.0
+   },
+   {
+    "text": "nent\u2019",
+    "line": 28,
+    "left": 282,
+    "top": 1636,
+    "width": 77,
+    "height": 71,
+    "conf": 40.0
+   },
+   {
+    "text": "0.00",
+    "line": 28,
+    "left": 660,
+    "top": 1638,
+    "width": 66,
+    "height": 47,
+    "conf": 93.0
+   },
+   {
+    "text": "Roundrnc",
+    "line": 29,
+    "left": 30,
+    "top": 1661,
+    "width": 124,
+    "height": 27,
+    "conf": 0.0
+   },
+   {
+    "text": "eC?",
+    "line": 29,
+    "left": 252,
+    "top": 1666,
+    "width": 91,
+    "height": 25,
+    "conf": 0.0
+   },
+   {
+    "text": "\u2018",
+    "line": 29,
+    "left": 683,
+    "top": 1678,
+    "width": 4,
+    "height": 7,
+    "conf": 42.0
+   },
+   {
+    "text": "otal",
+    "line": 30,
+    "left": 36,
+    "top": 1699,
+    "width": 71,
+    "height": 29,
+    "conf": 12.0
+   },
+   {
+    "text": "AttdrRaunding",
+    "line": 30,
+    "left": 121,
+    "top": 1689,
+    "width": 237,
+    "height": 56,
+    "conf": 29.0
+   },
+   {
+    "text": "21.40",
+    "line": 30,
+    "left": 643,
+    "top": 1697,
+    "width": 84,
+    "height": 29,
+    "conf": 96.0
+   },
+   {
+    "text": "cash",
+    "line": 31,
+    "left": 30,
+    "top": 1779,
+    "width": 63,
+    "height": 29,
+    "conf": 74.0
+   },
+   {
+    "text": "ee",
+    "line": 31,
+    "left": 619,
+    "top": 1779,
+    "width": 108,
+    "height": 58,
+    "conf": 20.0
+   },
+   {
+    "text": "CHANGE",
+    "line": 32,
+    "left": 29,
+    "top": 1860,
+    "width": 96,
+    "height": 28,
+    "conf": 95.0
+   },
+   {
+    "text": "ee",
+    "line": 32,
+    "left": 679,
+    "top": 1860,
+    "width": 49,
+    "height": 59,
+    "conf": 22.0
+   },
+   {
+    "text": "GST",
+    "line": 33,
+    "left": 29,
+    "top": 1940,
+    "width": 46,
+    "height": 28,
+    "conf": 95.0
+   },
+   {
+    "text": "Rate",
+    "line": 33,
+    "left": 94,
+    "top": 1941,
+    "width": 64,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "Ant",
+    "line": 33,
+    "left": 242,
+    "top": 1941,
+    "width": 46,
+    "height": 28,
+    "conf": 91.0
+   },
+   {
+    "text": "Excl",
+    "line": 33,
+    "left": 310,
+    "top": 1940,
+    "width": 59,
+    "height": 29,
+    "conf": 77.0
+   },
+   {
+    "text": "GST(RM)",
+    "line": 33,
+    "left": 392,
+    "top": 1940,
+    "width": 112,
+    "height": 35,
+    "conf": 91.0
+   },
+   {
+    "text": "Tax(RM)",
+    "line": 33,
+    "left": 595,
+    "top": 1941,
+    "width": 114,
+    "height": 35,
+    "conf": 80.0
+   },
+   {
+    "text": "5",
+    "line": 34,
+    "left": 29,
+    "top": 1981,
+    "width": 14,
+    "height": 28,
+    "conf": 87.0
+   },
+   {
+    "text": "=",
+    "line": 34,
+    "left": 62,
+    "top": 1989,
+    "width": 13,
+    "height": 12,
+    "conf": 87.0
+   },
+   {
+    "text": "6h",
+    "line": 34,
+    "left": 94,
+    "top": 1981,
+    "width": 30,
+    "height": 28,
+    "conf": 60.0
+   },
+   {
+    "text": "20,19",
+    "line": 34,
+    "left": 425,
+    "top": 1982,
+    "width": 82,
+    "height": 30,
+    "conf": 92.0
+   },
+   {
+    "text": "1.21",
+    "line": 34,
+    "left": 648,
+    "top": 1979,
+    "width": 60,
+    "height": 44,
+    "conf": 80.0
+   },
+   {
+    "text": ";",
+    "line": 34,
+    "left": 837,
+    "top": 1995,
+    "width": 4,
+    "height": 2,
+    "conf": 0.0
+   },
+   {
+    "text": "Z=",
+    "line": 35,
+    "left": 29,
+    "top": 2021,
+    "width": 44,
+    "height": 28,
+    "conf": 38.0
+   },
+   {
+    "text": "0%",
+    "line": 35,
+    "left": 93,
+    "top": 2021,
+    "width": 31,
+    "height": 28,
+    "conf": 93.0
+   },
+   {
+    "text": "0.00",
+    "line": 35,
+    "left": 442,
+    "top": 2023,
+    "width": 65,
+    "height": 30,
+    "conf": 94.0
+   },
+   {
+    "text": "0.00",
+    "line": 35,
+    "left": 645,
+    "top": 2025,
+    "width": 68,
+    "height": 30,
+    "conf": 88.0
+   },
+   {
+    "text": "Points",
+    "line": 36,
+    "left": 26,
+    "top": 2182,
+    "width": 96,
+    "height": 29,
+    "conf": 87.0
+   },
+   {
+    "text": "Missed:",
+    "line": 36,
+    "left": 141,
+    "top": 2183,
+    "width": 110,
+    "height": 31,
+    "conf": 83.0
+   },
+   {
+    "text": "20",
+    "line": 36,
+    "left": 307,
+    "top": 2186,
+    "width": 33,
+    "height": 29,
+    "conf": 84.0
+   },
+   {
+    "text": "Join",
+    "line": 37,
+    "left": 42,
+    "top": 2223,
+    "width": 64,
+    "height": 29,
+    "conf": 92.0
+   },
+   {
+    "text": "our",
+    "line": 37,
+    "left": 124,
+    "top": 2230,
+    "width": 47,
+    "height": 23,
+    "conf": 93.0
+   },
+   {
+    "text": "Meriah",
+    "line": 37,
+    "left": 190,
+    "top": 2225,
+    "width": 98,
+    "height": 31,
+    "conf": 83.0
+   },
+   {
+    "text": "Haiti",
+    "line": 37,
+    "left": 308,
+    "top": 2226,
+    "width": 96,
+    "height": 101,
+    "conf": 31.0
+   },
+   {
+    "text": "LU",
+    "line": 37,
+    "left": 442,
+    "top": 2230,
+    "width": 150,
+    "height": 102,
+    "conf": 20.0
+   },
+   {
+    "text": "in",
+    "line": 37,
+    "left": 632,
+    "top": 2233,
+    "width": 83,
+    "height": 102,
+    "conf": 45.0
+   },
+   {
+    "text": "LEE",
+    "line": 38,
+    "left": 162,
+    "top": 2265,
+    "width": 193,
+    "height": 61,
+    "conf": 16.0
+   },
+   {
+    "text": "UTA",
+    "line": 39,
+    "left": 55,
+    "top": 2262,
+    "width": 285,
+    "height": 97,
+    "conf": 12.0
+   },
+   {
+    "text": "LAT",
+    "line": 39,
+    "left": 361,
+    "top": 2329,
+    "width": 142,
+    "height": 33,
+    "conf": 26.0
+   },
+   {
+    "text": "Print",
+    "line": 40,
+    "left": 24,
+    "top": 2396,
+    "width": 78,
+    "height": 29,
+    "conf": 96.0
+   },
+   {
+    "text": "Date:",
+    "line": 40,
+    "left": 122,
+    "top": 2397,
+    "width": 77,
+    "height": 33,
+    "conf": 96.0
+   },
+   {
+    "text": "10/08/2017",
+    "line": 40,
+    "left": 225,
+    "top": 2400,
+    "width": 162,
+    "height": 37,
+    "conf": 93.0
+   },
+   {
+    "text": "03:26:22PM",
+    "line": 40,
+    "left": 407,
+    "top": 2406,
+    "width": 169,
+    "height": 36,
+    "conf": 87.0
+   },
+   {
+    "text": "Any",
+    "line": 41,
+    "left": 55,
+    "top": 2437,
+    "width": 49,
+    "height": 35,
+    "conf": 96.0
+   },
+   {
+    "text": "request",
+    "line": 41,
+    "left": 124,
+    "top": 2443,
+    "width": 111,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "for",
+    "line": 41,
+    "left": 255,
+    "top": 2443,
+    "width": 48,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "production",
+    "line": 41,
+    "left": 322,
+    "top": 2447,
+    "width": 168,
+    "height": 35,
+    "conf": 95.0
+   },
+   {
+    "text": "of",
+    "line": 41,
+    "left": 509,
+    "top": 2451,
+    "width": 31,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "full",
+    "line": 41,
+    "left": 561,
+    "top": 2453,
+    "width": 63,
+    "height": 33,
+    "conf": 95.0
+   },
+   {
+    "text": "tax",
+    "line": 41,
+    "left": 648,
+    "top": 2457,
+    "width": 51,
+    "height": 32,
+    "conf": 95.0
+   },
+   {
+    "text": "Invoice",
+    "line": 42,
+    "left": 58,
+    "top": 2479,
+    "width": 111,
+    "height": 33,
+    "conf": 85.0
+   },
+   {
+    "text": "or",
+    "line": 42,
+    "left": 187,
+    "top": 2491,
+    "width": 31,
+    "height": 24,
+    "conf": 96.0
+   },
+   {
+    "text": "related",
+    "line": 42,
+    "left": 240,
+    "top": 2485,
+    "width": 113,
+    "height": 35,
+    "conf": 96.0
+   },
+   {
+    "text": "payment",
+    "line": 42,
+    "left": 372,
+    "top": 2494,
+    "width": 116,
+    "height": 32,
+    "conf": 95.0
+   },
+   {
+    "text": "information",
+    "line": 42,
+    "left": 512,
+    "top": 2495,
+    "width": 187,
+    "height": 37,
+    "conf": 56.0
+   },
+   {
+    "text": "shall",
+    "line": 43,
+    "left": 53,
+    "top": 2519,
+    "width": 78,
+    "height": 34,
+    "conf": 66.0
+   },
+   {
+    "text": "be",
+    "line": 43,
+    "left": 170,
+    "top": 2525,
+    "width": 31,
+    "height": 31,
+    "conf": 66.0
+   },
+   {
+    "text": "made",
+    "line": 43,
+    "left": 220,
+    "top": 2528,
+    "width": 65,
+    "height": 31,
+    "conf": 95.0
+   },
+   {
+    "text": "within",
+    "line": 43,
+    "left": 304,
+    "top": 2531,
+    "width": 100,
+    "height": 34,
+    "conf": 96.0
+   },
+   {
+    "text": "3",
+    "line": 43,
+    "left": 423,
+    "top": 2535,
+    "width": 15,
+    "height": 31,
+    "conf": 95.0
+   },
+   {
+    "text": "months",
+    "line": 43,
+    "left": 457,
+    "top": 2537,
+    "width": 101,
+    "height": 34,
+    "conf": 95.0
+   },
+   {
+    "text": "i",
+    "line": 43,
+    "left": 580,
+    "top": 2540,
+    "width": 12,
+    "height": 32,
+    "conf": 0.0
+   },
+   {
+    "text": "iCmathe",
+    "line": 43,
+    "left": 599,
+    "top": 2540,
+    "width": 118,
+    "height": 36,
+    "conf": 0.0
+   },
+   {
+    "text": "ese",
+    "line": 43,
+    "left": 767,
+    "top": 2556,
+    "width": 109,
+    "height": 30,
+    "conf": 1.0
+   },
+   {
+    "text": "date",
+    "line": 44,
+    "left": 37,
+    "top": 2561,
+    "width": 64,
+    "height": 50,
+    "conf": 75.0
+   },
+   {
+    "text": "of",
+    "line": 44,
+    "left": 120,
+    "top": 2565,
+    "width": 29,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "purchase,",
+    "line": 44,
+    "left": 169,
+    "top": 2569,
+    "width": 145,
+    "height": 39,
+    "conf": 96.0
+   },
+   {
+    "text": "failing",
+    "line": 44,
+    "left": 338,
+    "top": 2573,
+    "width": 117,
+    "height": 41,
+    "conf": 95.0
+   },
+   {
+    "text": "which",
+    "line": 44,
+    "left": 475,
+    "top": 2579,
+    "width": 84,
+    "height": 37,
+    "conf": 95.0
+   },
+   {
+    "text": "HILO",
+    "line": 44,
+    "left": 578,
+    "top": 2584,
+    "width": 86,
+    "height": 35,
+    "conf": 0.0
+   },
+   {
+    "text": "UN",
+    "line": 44,
+    "left": 629,
+    "top": 2580,
+    "width": 33,
+    "height": 55,
+    "conf": 0.0
+   },
+   {
+    "text": "eta",
+    "line": 44,
+    "left": 684,
+    "top": 2589,
+    "width": 32,
+    "height": 32,
+    "conf": 0.0
+   },
+   {
+    "text": "ere",
+    "line": 44,
+    "left": 797,
+    "top": 2609,
+    "width": 3,
+    "height": 4,
+    "conf": 27.0
+   },
+   {
+    "text": "its",
+    "line": 45,
+    "left": 55,
+    "top": 2606,
+    "width": 45,
+    "height": 31,
+    "conf": 95.0
+   },
+   {
+    "text": "absolute",
+    "line": 45,
+    "left": 119,
+    "top": 2607,
+    "width": 132,
+    "height": 49,
+    "conf": 96.0
+   },
+   {
+    "text": "discretion",
+    "line": 45,
+    "left": 270,
+    "top": 2614,
+    "width": 168,
+    "height": 40,
+    "conf": 94.0
+   },
+   {
+    "text": "as",
+    "line": 45,
+    "left": 458,
+    "top": 2631,
+    "width": 31,
+    "height": 24,
+    "conf": 94.0
+   },
+   {
+    "text": "deem",
+    "line": 45,
+    "left": 509,
+    "top": 2624,
+    "width": 67,
+    "height": 36,
+    "conf": 96.0
+   },
+   {
+    "text": "fit",
+    "line": 45,
+    "left": 599,
+    "top": 2628,
+    "width": 46,
+    "height": 34,
+    "conf": 96.0
+   },
+   {
+    "text": "may",
+    "line": 45,
+    "left": 667,
+    "top": 2639,
+    "width": 51,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "a",
+    "line": 45,
+    "left": 811,
+    "top": 2659,
+    "width": 13,
+    "height": 10,
+    "conf": 11.0
+   },
+   {
+    "text": "reject",
+    "line": 46,
+    "left": 88,
+    "top": 2653,
+    "width": 93,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "or",
+    "line": 46,
+    "left": 201,
+    "top": 2663,
+    "width": 32,
+    "height": 24,
+    "conf": 96.0
+   },
+   {
+    "text": "refuse",
+    "line": 46,
+    "left": 255,
+    "top": 2658,
+    "width": 97,
+    "height": 35,
+    "conf": 96.0
+   },
+   {
+    "text": "to",
+    "line": 46,
+    "left": 371,
+    "top": 2664,
+    "width": 32,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "entertain",
+    "line": 46,
+    "left": 423,
+    "top": 2668,
+    "width": 153,
+    "height": 36,
+    "conf": 3.0
+   },
+   {
+    "text": "such",
+    "line": 46,
+    "left": 596,
+    "top": 2674,
+    "width": 69,
+    "height": 33,
+    "conf": 96.0
+   },
+   {
+    "text": "2",
+    "line": 46,
+    "left": 806,
+    "top": 2673,
+    "width": 12,
+    "height": 8,
+    "conf": 12.0
+   },
+   {
+    "text": "request",
+    "line": 47,
+    "left": 322,
+    "top": 2709,
+    "width": 114,
+    "height": 33,
+    "conf": 77.0
+   },
+   {
+    "text": "\u00a9",
+    "line": 47,
+    "left": 786,
+    "top": 2741,
+    "width": 22,
+    "height": 22,
+    "conf": 26.0
+   },
+   {
+    "text": "Thank",
+    "line": 48,
+    "left": 117,
+    "top": 2736,
+    "width": 82,
+    "height": 37,
+    "conf": 96.0
+   },
+   {
+    "text": "You",
+    "line": 48,
+    "left": 217,
+    "top": 2744,
+    "width": 49,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "and",
+    "line": 48,
+    "left": 285,
+    "top": 2748,
+    "width": 49,
+    "height": 32,
+    "conf": 94.0
+   },
+   {
+    "text": "Please",
+    "line": 48,
+    "left": 353,
+    "top": 2750,
+    "width": 102,
+    "height": 36,
+    "conf": 94.0
+   },
+   {
+    "text": "Cone",
+    "line": 48,
+    "left": 474,
+    "top": 2757,
+    "width": 68,
+    "height": 34,
+    "conf": 63.0
+   },
+   {
+    "text": "Again",
+    "line": 48,
+    "left": 561,
+    "top": 2761,
+    "width": 87,
+    "height": 37,
+    "conf": 95.0
+   }
+  ],
+  "text": "TRI SHAAS SDN BHD (728515-M)\nMYDIN MART SRI MUDA\n4-20, Jalan Ria 25/62 Taman Sri Muda\nSeksyen 25, 40400 Shah Alam Selangor\nTel : 03-51217970 Fax ; 03-51218059\nGST ID: 000429164592\n| RECEIPT\nTerminal; 195 - 5505P0S011\nTrans # : 322563\nfate : 10/08/2017 03:26:21PM\nCashier : CH107004\nHSM - ALMIDAH\nPARTNER E/LOPE 4.5INX9.5IN N42g2 EA oS\n3555023304662 2k 2.60 5.20\nPLASTIC BAG RMO,20 EA io\n2301000017984 | 0.20 0.20 :\nTEN Q E/LOPE ISINXIQIN TQ-S1015 EA 9\n9555023307724 2 2.50 9.00\nUMGE S/NT 100NX7SM, N/GRN EA ao\n9555495401722 1 * 3.00 3.00\nUMOE S/NT 1COMX75M, N/YLW EA eS\n5555495460905 ees 3.00 3.00\nUNGE S/NT SOMX38M, N/YLW EA -\n4255495400961 ] at 2.50 en\n\u2018MOE S/NT-7SMNSOM, N/PINK EA gs\nSSS4ISADETA., ee\ngE ae SARs eee ania 9\nae ee mG\nccurth it nent\u2019 0.00\nRoundrnc eC? \u2018\notal AttdrRaunding 21.40\ncash ee\nCHANGE ee\nGST Rate Ant Excl GST(RM) Tax(RM)\n5 = 6h 20,19 1.21 ;\nZ= 0% 0.00 0.00\nPoints Missed: 20\nJoin our Meriah Haiti LU in\nLEE\nUTA LAT\nPrint Date: 10/08/2017 03:26:22PM\nAny request for production of full tax\nInvoice or related payment information\nshall be made within 3 months i iCmathe ese\ndate of purchase, failing which HILO UN eta ere\nits absolute discretion as deem fit may a\nreject or refuse to entertain such 2\nrequest \u00a9\nThank You and Please Cone Again",
+  "expected_total": 21.4,
+  "merchant": "Seksyen 25, 40400 Shah Alam Selangor",
+  "date": "2017-08-10",
+  "total": 0.2,
+  "confidence": 0.768,
+  "journal": {
+   "date": "2017-08-10",
+   "memo": "Seksyen 25, 40400 Shah Alam Selangor",
+   "lines": [
+    {
+     "account": "6900",
+     "name": "General expense",
+     "debit": 0.2,
+     "credit": 0.0
+    },
+    {
+     "account": "1010",
+     "name": "Cash on hand",
+     "debit": 0.0,
+     "credit": 0.2
+    }
+   ],
+   "balanced": true,
+   "classification": "no keyword matched, default account"
+  }
+ },
+ {
+  "id": "083",
+  "tokens": [
+   {
+    "text": "OPAC",
+    "line": 0,
+    "left": 79,
+    "top": 127,
+    "width": 95,
+    "height": 32,
+    "conf": 95.0
+   },
+   {
+    "text": "MARKETING",
+    "line": 0,
+    "left": 189,
+    "top": 128,
+    "width": 214,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "SDN",
+    "line": 0,
+    "left": 416,
+    "top": 130,
+    "width": 72,
+    "height": 31,
+    "conf": 95.0
+   },
+   {
+    "text": "BHD",
+    "line": 0,
+    "left": 505,
+    "top": 130,
+    "width": 73,
+    "height": 32,
+    "conf": 91.0
+   },
+   {
+    "text": "(1070687-M)",
+    "line": 0,
+    "left": 592,
+    "top": 130,
+    "width": 226,
+    "height": 41,
+    "conf": 91.0
+   },
+   {
+    "text": "JALAN",
+    "line": 1,
+    "left": 69,
+    "top": 193,
+    "width": 99,
+    "height": 31,
+    "conf": 90.0
+   },
+   {
+    "text": "MANIS",
+    "line": 1,
+    "left": 185,
+    "top": 194,
+    "width": 106,
+    "height": 32,
+    "conf": 90.0
+   },
+   {
+    "text": "4",
+    "line": 1,
+    "left": 304,
+    "top": 196,
+    "width": 17,
+    "height": 29,
+    "conf": 92.0
+   },
+   {
+    "text": "TAMAN",
+    "line": 1,
+    "left": 334,
+    "top": 195,
+    "width": 119,
+    "height": 32,
+    "conf": 92.0
+   },
+   {
+    "text": "SEGAR",
+    "line": 1,
+    "left": 468,
+    "top": 196,
+    "width": 110,
+    "height": 31,
+    "conf": 90.0
+   },
+   {
+    "text": "56100",
+    "line": 1,
+    "left": 594,
+    "top": 197,
+    "width": 98,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "KL",
+    "line": 1,
+    "left": 707,
+    "top": 198,
+    "width": 37,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "L:",
+    "line": 2,
+    "left": 62,
+    "top": 247,
+    "width": 24,
+    "height": 30,
+    "conf": 43.0
+   },
+   {
+    "text": "03-91334364",
+    "line": 2,
+    "left": 103,
+    "top": 248,
+    "width": 216,
+    "height": 31,
+    "conf": 91.0
+   },
+   {
+    "text": "FAX:",
+    "line": 2,
+    "left": 369,
+    "top": 249,
+    "width": 71,
+    "height": 31,
+    "conf": 86.0
+   },
+   {
+    "text": "03-91310522",
+    "line": 2,
+    "left": 457,
+    "top": 250,
+    "width": 215,
+    "height": 32,
+    "conf": 91.0
+   },
+   {
+    "text": ".vivopac.com",
+    "line": 3,
+    "left": 104,
+    "top": 318,
+    "width": 209,
+    "height": 37,
+    "conf": 73.0
+   },
+   {
+    "text": "\u201cGST",
+    "line": 4,
+    "left": 2,
+    "top": 380,
+    "width": 82,
+    "height": 30,
+    "conf": 49.0
+   },
+   {
+    "text": "REG:",
+    "line": 4,
+    "left": 98,
+    "top": 381,
+    "width": 76,
+    "height": 30,
+    "conf": 96.0
+   },
+   {
+    "text": "000565805056",
+    "line": 4,
+    "left": 189,
+    "top": 382,
+    "width": 246,
+    "height": 30,
+    "conf": 96.0
+   },
+   {
+    "text": "INVOICE",
+    "line": 5,
+    "left": 107,
+    "top": 466,
+    "width": 176,
+    "height": 33,
+    "conf": 95.0
+   },
+   {
+    "text": "'",
+    "line": 6,
+    "left": 2,
+    "top": 736,
+    "width": 10,
+    "height": 42,
+    "conf": 0.0
+   },
+   {
+    "text": "|",
+    "line": 7,
+    "left": 2,
+    "top": 902,
+    "width": 22,
+    "height": 23,
+    "conf": 56.0
+   },
+   {
+    "text": "Doc",
+    "line": 7,
+    "left": 56,
+    "top": 894,
+    "width": 5,
+    "height": 11,
+    "conf": 85.0
+   },
+   {
+    "text": "#",
+    "line": 7,
+    "left": 92,
+    "top": 884,
+    "width": 22,
+    "height": 27,
+    "conf": 60.0
+   },
+   {
+    "text": ":",
+    "line": 7,
+    "left": 106,
+    "top": 878,
+    "width": 26,
+    "height": 51,
+    "conf": 60.0
+   },
+   {
+    "text": "CS21539777",
+    "line": 7,
+    "left": 230,
+    "top": 885,
+    "width": 187,
+    "height": 27,
+    "conf": 61.0
+   },
+   {
+    "text": "|",
+    "line": 8,
+    "left": 0,
+    "top": 922,
+    "width": 10,
+    "height": 58,
+    "conf": 35.0
+   },
+   {
+    "text": "Date",
+    "line": 8,
+    "left": 2,
+    "top": 926,
+    "width": 110,
+    "height": 50,
+    "conf": 74.0
+   },
+   {
+    "text": ":",
+    "line": 8,
+    "left": 87,
+    "top": 922,
+    "width": 29,
+    "height": 58,
+    "conf": 79.0
+   },
+   {
+    "text": "30/05/2017",
+    "line": 8,
+    "left": 230,
+    "top": 934,
+    "width": 177,
+    "height": 33,
+    "conf": 96.0
+   },
+   {
+    "text": "10:18:02",
+    "line": 8,
+    "left": 422,
+    "top": 936,
+    "width": 132,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "AM",
+    "line": 8,
+    "left": 563,
+    "top": 936,
+    "width": 45,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "Pfomoter",
+    "line": 9,
+    "left": 2,
+    "top": 975,
+    "width": 155,
+    "height": 49,
+    "conf": 11.0
+   },
+   {
+    "text": ":",
+    "line": 9,
+    "left": 172,
+    "top": 991,
+    "width": 5,
+    "height": 20,
+    "conf": 54.0
+   },
+   {
+    "text": "Terminal:",
+    "line": 10,
+    "left": 2,
+    "top": 1024,
+    "width": 168,
+    "height": 50,
+    "conf": 9.0
+   },
+   {
+    "text": "To2",
+    "line": 10,
+    "left": 230,
+    "top": 1032,
+    "width": 55,
+    "height": 27,
+    "conf": 39.0
+   },
+   {
+    "text": "Cashier:",
+    "line": 10,
+    "left": 407,
+    "top": 1033,
+    "width": 127,
+    "height": 27,
+    "conf": 90.0
+   },
+   {
+    "text": "ME",
+    "line": 10,
+    "left": 614,
+    "top": 1034,
+    "width": 42,
+    "height": 27,
+    "conf": 73.0
+   },
+   {
+    "text": "WDESCRIPTION",
+    "line": 11,
+    "left": 7,
+    "top": 1117,
+    "width": 233,
+    "height": 49,
+    "conf": 0.0
+   },
+   {
+    "text": "PRICE",
+    "line": 11,
+    "left": 362,
+    "top": 1120,
+    "width": 106,
+    "height": 3,
+    "conf": 0.0
+   },
+   {
+    "text": "Disc.",
+    "line": 11,
+    "left": 480,
+    "top": 1121,
+    "width": 95,
+    "height": 3,
+    "conf": 55.0
+   },
+   {
+    "text": "~~",
+    "line": 11,
+    "left": 587,
+    "top": 1121,
+    "width": 6,
+    "height": 3,
+    "conf": 34.0
+   },
+   {
+    "text": "AMOUNT",
+    "line": 11,
+    "left": 624,
+    "top": 1113,
+    "width": 144,
+    "height": 69,
+    "conf": 0.0
+   },
+   {
+    "text": "TAX\u201d",
+    "line": 11,
+    "left": 767,
+    "top": 1113,
+    "width": 91,
+    "height": 69,
+    "conf": 0.0
+   },
+   {
+    "text": "QTY",
+    "line": 12,
+    "left": 70,
+    "top": 1176,
+    "width": 60,
+    "height": 52,
+    "conf": 92.0
+   },
+   {
+    "text": "RM",
+    "line": 12,
+    "left": 423,
+    "top": 1191,
+    "width": 40,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "RM",
+    "line": 12,
+    "left": 710,
+    "top": 1193,
+    "width": 42,
+    "height": 27,
+    "conf": 84.0
+   },
+   {
+    "text": "CODE",
+    "line": 12,
+    "left": 775,
+    "top": 1185,
+    "width": 84,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": ")",
+    "line": 13,
+    "left": 55,
+    "top": 1275,
+    "width": 5,
+    "height": 11,
+    "conf": 0.0
+   },
+   {
+    "text": "13",
+    "line": 13,
+    "left": 88,
+    "top": 1243,
+    "width": 40,
+    "height": 49,
+    "conf": 87.0
+   },
+   {
+    "text": "(10A)",
+    "line": 13,
+    "left": 141,
+    "top": 1244,
+    "width": 96,
+    "height": 56,
+    "conf": 92.0
+   },
+   {
+    "text": "aan",
+    "line": 13,
+    "left": 269,
+    "top": 1244,
+    "width": 44,
+    "height": 4,
+    "conf": 42.0
+   },
+   {
+    "text": "er",
+    "line": 13,
+    "left": 406,
+    "top": 1245,
+    "width": 22,
+    "height": 4,
+    "conf": 20.0
+   },
+   {
+    "text": "eat",
+    "line": 13,
+    "left": 549,
+    "top": 1246,
+    "width": 102,
+    "height": 5,
+    "conf": 27.0
+   },
+   {
+    "text": "1.00",
+    "line": 14,
+    "left": 83,
+    "top": 1315,
+    "width": 62,
+    "height": 26,
+    "conf": 90.0
+   },
+   {
+    "text": "PKT",
+    "line": 14,
+    "left": 159,
+    "top": 1315,
+    "width": 55,
+    "height": 26,
+    "conf": 85.0
+   },
+   {
+    "text": "*",
+    "line": 14,
+    "left": 256,
+    "top": 1320,
+    "width": 12,
+    "height": 12,
+    "conf": 85.0
+   },
+   {
+    "text": "0.7500",
+    "line": 14,
+    "left": 368,
+    "top": 1312,
+    "width": 103,
+    "height": 41,
+    "conf": 88.0
+   },
+   {
+    "text": "075'",
+    "line": 14,
+    "left": 689,
+    "top": 1318,
+    "width": 64,
+    "height": 27,
+    "conf": 12.0
+   },
+   {
+    "text": "\u201cSR",
+    "line": 14,
+    "left": 797,
+    "top": 1319,
+    "width": 38,
+    "height": 27,
+    "conf": 28.0
+   },
+   {
+    "text": "26",
+    "line": 15,
+    "left": 54,
+    "top": 1396,
+    "width": 4,
+    "height": 5,
+    "conf": 41.0
+   },
+   {
+    "text": "x",
+    "line": 15,
+    "left": 77,
+    "top": 1387,
+    "width": 20,
+    "height": 20,
+    "conf": 84.0
+   },
+   {
+    "text": "33",
+    "line": 15,
+    "left": 109,
+    "top": 1381,
+    "width": 41,
+    "height": 27,
+    "conf": 84.0
+   },
+   {
+    "text": "(85HT)",
+    "line": 15,
+    "left": 163,
+    "top": 1380,
+    "width": 119,
+    "height": 36,
+    "conf": 84.0
+   },
+   {
+    "text": "Red",
+    "line": 15,
+    "left": 296,
+    "top": 1381,
+    "width": 63,
+    "height": 28,
+    "conf": 95.0
+   },
+   {
+    "text": "7",
+    "line": 15,
+    "left": 926,
+    "top": 1386,
+    "width": 4,
+    "height": 8,
+    "conf": 52.0
+   },
+   {
+    "text": "1.00",
+    "line": 16,
+    "left": 83,
+    "top": 1431,
+    "width": 62,
+    "height": 26,
+    "conf": 92.0
+   },
+   {
+    "text": "PKT",
+    "line": 16,
+    "left": 159,
+    "top": 1431,
+    "width": 56,
+    "height": 27,
+    "conf": 80.0
+   },
+   {
+    "text": "*",
+    "line": 16,
+    "left": 256,
+    "top": 1435,
+    "width": 13,
+    "height": 13,
+    "conf": 91.0
+   },
+   {
+    "text": "8.0000",
+    "line": 16,
+    "left": 369,
+    "top": 1432,
+    "width": 102,
+    "height": 27,
+    "conf": 84.0
+   },
+   {
+    "text": "8.00",
+    "line": 16,
+    "left": 690,
+    "top": 1434,
+    "width": 65,
+    "height": 27,
+    "conf": 95.0
+   },
+   {
+    "text": "SR",
+    "line": 16,
+    "left": 797,
+    "top": 1435,
+    "width": 38,
+    "height": 26,
+    "conf": 94.0
+   },
+   {
+    "text": "24",
+    "line": 17,
+    "left": 46,
+    "top": 1536,
+    "width": 2,
+    "height": 2,
+    "conf": 36.0
+   },
+   {
+    "text": "x",
+    "line": 17,
+    "left": 78,
+    "top": 1503,
+    "width": 20,
+    "height": 21,
+    "conf": 95.0
+   },
+   {
+    "text": "28",
+    "line": 17,
+    "left": 111,
+    "top": 1498,
+    "width": 40,
+    "height": 26,
+    "conf": 93.0
+   },
+   {
+    "text": "(75KT)",
+    "line": 17,
+    "left": 164,
+    "top": 1496,
+    "width": 119,
+    "height": 37,
+    "conf": 26.0
+   },
+   {
+    "text": "Red",
+    "line": 17,
+    "left": 296,
+    "top": 1498,
+    "width": 63,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": ">)",
+    "line": 18,
+    "left": 5,
+    "top": 1552,
+    "width": 21,
+    "height": 40,
+    "conf": 25.0
+   },
+   {
+    "text": "1.00",
+    "line": 18,
+    "left": 83,
+    "top": 1549,
+    "width": 63,
+    "height": 27,
+    "conf": 48.0
+   },
+   {
+    "text": "PKT",
+    "line": 18,
+    "left": 160,
+    "top": 1549,
+    "width": 56,
+    "height": 27,
+    "conf": 48.0
+   },
+   {
+    "text": "\u2122",
+    "line": 18,
+    "left": 256,
+    "top": 1554,
+    "width": 13,
+    "height": 13,
+    "conf": 25.0
+   },
+   {
+    "text": "6.0000",
+    "line": 18,
+    "left": 369,
+    "top": 1544,
+    "width": 101,
+    "height": 45,
+    "conf": 96.0
+   },
+   {
+    "text": "6.00",
+    "line": 18,
+    "left": 690,
+    "top": 1552,
+    "width": 65,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "SR",
+    "line": 18,
+    "left": 797,
+    "top": 1553,
+    "width": 38,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "'",
+    "line": 19,
+    "left": 2,
+    "top": 1602,
+    "width": 4,
+    "height": 22,
+    "conf": 31.0
+   },
+   {
+    "text": "Price",
+    "line": 19,
+    "left": 14,
+    "top": 1613,
+    "width": 94,
+    "height": 41,
+    "conf": 77.0
+   },
+   {
+    "text": "Label",
+    "line": 19,
+    "left": 121,
+    "top": 1613,
+    "width": 90,
+    "height": 30,
+    "conf": 96.0
+   },
+   {
+    "text": "(PLAIN)",
+    "line": 19,
+    "left": 223,
+    "top": 1614,
+    "width": 135,
+    "height": 36,
+    "conf": 96.0
+   },
+   {
+    "text": "7",
+    "line": 20,
+    "left": 1,
+    "top": 1625,
+    "width": 25,
+    "height": 87,
+    "conf": 63.0
+   },
+   {
+    "text": "}",
+    "line": 20,
+    "left": 46,
+    "top": 1660,
+    "width": 5,
+    "height": 26,
+    "conf": 32.0
+   },
+   {
+    "text": "2.00",
+    "line": 20,
+    "left": 80,
+    "top": 1666,
+    "width": 66,
+    "height": 26,
+    "conf": 94.0
+   },
+   {
+    "text": "ROLL",
+    "line": 20,
+    "left": 160,
+    "top": 1666,
+    "width": 73,
+    "height": 27,
+    "conf": 93.0
+   },
+   {
+    "text": "*",
+    "line": 20,
+    "left": 256,
+    "top": 1671,
+    "width": 13,
+    "height": 11,
+    "conf": 92.0
+   },
+   {
+    "text": "1.5000",
+    "line": 20,
+    "left": 372,
+    "top": 1664,
+    "width": 99,
+    "height": 40,
+    "conf": 96.0
+   },
+   {
+    "text": "3.00",
+    "line": 20,
+    "left": 690,
+    "top": 1670,
+    "width": 65,
+    "height": 26,
+    "conf": 94.0
+   },
+   {
+    "text": "SR",
+    "line": 20,
+    "left": 797,
+    "top": 1671,
+    "width": 39,
+    "height": 26,
+    "conf": 94.0
+   },
+   {
+    "text": "Item",
+    "line": 21,
+    "left": 3,
+    "top": 1754,
+    "width": 96,
+    "height": 59,
+    "conf": 58.0
+   },
+   {
+    "text": "Count:",
+    "line": 21,
+    "left": 114,
+    "top": 1766,
+    "width": 111,
+    "height": 32,
+    "conf": 94.0
+   },
+   {
+    "text": "4",
+    "line": 21,
+    "left": 254,
+    "top": 1766,
+    "width": 20,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "Ttem",
+    "line": 21,
+    "left": 460,
+    "top": 1768,
+    "width": 79,
+    "height": 32,
+    "conf": 87.0
+   },
+   {
+    "text": "Qty:",
+    "line": 21,
+    "left": 554,
+    "top": 1769,
+    "width": 68,
+    "height": 38,
+    "conf": 93.0
+   },
+   {
+    "text": "5.00",
+    "line": 21,
+    "left": 665,
+    "top": 1769,
+    "width": 74,
+    "height": 31,
+    "conf": 93.0
+   },
+   {
+    "text": "|",
+    "line": 22,
+    "left": 3,
+    "top": 1939,
+    "width": 51,
+    "height": 45,
+    "conf": 30.0
+   },
+   {
+    "text": "Sub",
+    "line": 22,
+    "left": 61,
+    "top": 1951,
+    "width": 57,
+    "height": 27,
+    "conf": 86.0
+   },
+   {
+    "text": "Total",
+    "line": 22,
+    "left": 126,
+    "top": 1951,
+    "width": 74,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "(Exclusive",
+    "line": 22,
+    "left": 213,
+    "top": 1952,
+    "width": 147,
+    "height": 34,
+    "conf": 94.0
+   },
+   {
+    "text": "GST)",
+    "line": 22,
+    "left": 370,
+    "top": 1952,
+    "width": 72,
+    "height": 35,
+    "conf": 93.0
+   },
+   {
+    "text": ":",
+    "line": 22,
+    "left": 457,
+    "top": 1959,
+    "width": 5,
+    "height": 21,
+    "conf": 91.0
+   },
+   {
+    "text": "17.75",
+    "line": 22,
+    "left": 685,
+    "top": 1955,
+    "width": 79,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "f",
+    "line": 23,
+    "left": 2,
+    "top": 2000,
+    "width": 9,
+    "height": 30,
+    "conf": 0.0
+   },
+   {
+    "text": "GST",
+    "line": 23,
+    "left": 322,
+    "top": 2012,
+    "width": 59,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "6%",
+    "line": 23,
+    "left": 392,
+    "top": 2013,
+    "width": 50,
+    "height": 26,
+    "conf": 93.0
+   },
+   {
+    "text": ":",
+    "line": 23,
+    "left": 457,
+    "top": 2019,
+    "width": 5,
+    "height": 19,
+    "conf": 92.0
+   },
+   {
+    "text": "1.07",
+    "line": 23,
+    "left": 702,
+    "top": 2014,
+    "width": 62,
+    "height": 27,
+    "conf": 94.0
+   },
+   {
+    "text": "ae",
+    "line": 24,
+    "left": 21,
+    "top": 2070,
+    "width": 21,
+    "height": 42,
+    "conf": 28.0
+   },
+   {
+    "text": "Rounding",
+    "line": 24,
+    "left": 234,
+    "top": 2074,
+    "width": 138,
+    "height": 35,
+    "conf": 96.0
+   },
+   {
+    "text": "Ad).",
+    "line": 24,
+    "left": 384,
+    "top": 2075,
+    "width": 56,
+    "height": 34,
+    "conf": 76.0
+   },
+   {
+    "text": ":",
+    "line": 24,
+    "left": 458,
+    "top": 2082,
+    "width": 4,
+    "height": 20,
+    "conf": 92.0
+   },
+   {
+    "text": "-0.02",
+    "line": 24,
+    "left": 688,
+    "top": 2078,
+    "width": 76,
+    "height": 26,
+    "conf": 84.0
+   },
+   {
+    "text": "Rounded",
+    "line": 25,
+    "left": 61,
+    "top": 2137,
+    "width": 164,
+    "height": 34,
+    "conf": 96.0
+   },
+   {
+    "text": "Total",
+    "line": 25,
+    "left": 238,
+    "top": 2138,
+    "width": 101,
+    "height": 34,
+    "conf": 95.0
+   },
+   {
+    "text": "(RM):",
+    "line": 25,
+    "left": 353,
+    "top": 2138,
+    "width": 111,
+    "height": 41,
+    "conf": 93.0
+   },
+   {
+    "text": "18.80",
+    "line": 25,
+    "left": 660,
+    "top": 2142,
+    "width": 107,
+    "height": 32,
+    "conf": 95.0
+   },
+   {
+    "text": "Cash",
+    "line": 26,
+    "left": 65,
+    "top": 2220,
+    "width": 71,
+    "height": 44,
+    "conf": 96.0
+   },
+   {
+    "text": "20,00",
+    "line": 26,
+    "left": 683,
+    "top": 2229,
+    "width": 85,
+    "height": 27,
+    "conf": 76.0
+   },
+   {
+    "text": "Cash",
+    "line": 27,
+    "left": 65,
+    "top": 2278,
+    "width": 71,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "Change",
+    "line": 27,
+    "left": 148,
+    "top": 2278,
+    "width": 112,
+    "height": 36,
+    "conf": 96.0
+   },
+   {
+    "text": "1.20",
+    "line": 27,
+    "left": 704,
+    "top": 2283,
+    "width": 63,
+    "height": 28,
+    "conf": 95.0
+   },
+   {
+    "text": "Summary",
+    "line": 28,
+    "left": 89,
+    "top": 2370,
+    "width": 139,
+    "height": 34,
+    "conf": 93.0
+   },
+   {
+    "text": "Amount(RM)",
+    "line": 28,
+    "left": 336,
+    "top": 2368,
+    "width": 174,
+    "height": 43,
+    "conf": 90.0
+   },
+   {
+    "text": "Tax(RM)",
+    "line": 28,
+    "left": 627,
+    "top": 2373,
+    "width": 127,
+    "height": 35,
+    "conf": 90.0
+   },
+   {
+    "text": "@",
+    "line": 29,
+    "left": 70,
+    "top": 2435,
+    "width": 29,
+    "height": 32,
+    "conf": 90.0
+   },
+   {
+    "text": "6",
+    "line": 29,
+    "left": 111,
+    "top": 2436,
+    "width": 17,
+    "height": 27,
+    "conf": 84.0
+   },
+   {
+    "text": "%",
+    "line": 29,
+    "left": 140,
+    "top": 2436,
+    "width": 31,
+    "height": 27,
+    "conf": 84.0
+   },
+   {
+    "text": "17.70",
+    "line": 29,
+    "left": 427,
+    "top": 2438,
+    "width": 80,
+    "height": 26,
+    "conf": 58.0
+   },
+   {
+    "text": "1.07",
+    "line": 29,
+    "left": 696,
+    "top": 2439,
+    "width": 62,
+    "height": 27,
+    "conf": 82.0
+   },
+   {
+    "text": "Terms",
+    "line": 30,
+    "left": 61,
+    "top": 2530,
+    "width": 287,
+    "height": 34,
+    "conf": 93.0
+   },
+   {
+    "text": "&",
+    "line": 30,
+    "left": 152,
+    "top": 2526,
+    "width": 35,
+    "height": 50,
+    "conf": 93.0
+   },
+   {
+    "text": "Conditions",
+    "line": 30,
+    "left": 190,
+    "top": 2530,
+    "width": 158,
+    "height": 34,
+    "conf": 94.0
+   },
+   {
+    "text": "Goods",
+    "line": 31,
+    "left": 64,
+    "top": 2568,
+    "width": 88,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "sold",
+    "line": 31,
+    "left": 164,
+    "top": 2569,
+    "width": 56,
+    "height": 27,
+    "conf": 95.0
+   },
+   {
+    "text": "are",
+    "line": 31,
+    "left": 234,
+    "top": 2576,
+    "width": 45,
+    "height": 20,
+    "conf": 96.0
+   },
+   {
+    "text": "not",
+    "line": 31,
+    "left": 290,
+    "top": 2573,
+    "width": 44,
+    "height": 23,
+    "conf": 96.0
+   },
+   {
+    "text": "refundable",
+    "line": 31,
+    "left": 347,
+    "top": 2570,
+    "width": 151,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "with",
+    "line": 31,
+    "left": 513,
+    "top": 2572,
+    "width": 57,
+    "height": 25,
+    "conf": 96.0
+   },
+   {
+    "text": "cash.",
+    "line": 31,
+    "left": 584,
+    "top": 2571,
+    "width": 72,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "|",
+    "line": 32,
+    "left": 4,
+    "top": 2608,
+    "width": 12,
+    "height": 20,
+    "conf": 70.0
+   },
+   {
+    "text": "For",
+    "line": 32,
+    "left": 66,
+    "top": 2609,
+    "width": 43,
+    "height": 26,
+    "conf": 36.0
+   },
+   {
+    "text": "excharige",
+    "line": 32,
+    "left": 122,
+    "top": 2608,
+    "width": 135,
+    "height": 33,
+    "conf": 85.0
+   },
+   {
+    "text": "of",
+    "line": 32,
+    "left": 271,
+    "top": 2609,
+    "width": 28,
+    "height": 26,
+    "conf": 97.0
+   },
+   {
+    "text": "goods",
+    "line": 32,
+    "left": 309,
+    "top": 2610,
+    "width": 83,
+    "height": 32,
+    "conf": 95.0
+   },
+   {
+    "text": "sold",
+    "line": 32,
+    "left": 406,
+    "top": 2610,
+    "width": 55,
+    "height": 26,
+    "conf": 95.0
+   },
+   {
+    "text": "the",
+    "line": 32,
+    "left": 476,
+    "top": 2610,
+    "width": 43,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "following",
+    "line": 32,
+    "left": 533,
+    "top": 2610,
+    "width": 124,
+    "height": 33,
+    "conf": 96.0
+   },
+   {
+    "text": "apply:",
+    "line": 32,
+    "left": 672,
+    "top": 2610,
+    "width": 84,
+    "height": 33,
+    "conf": 96.0
+   },
+   {
+    "text": "1.",
+    "line": 33,
+    "left": 67,
+    "top": 2648,
+    "width": 23,
+    "height": 27,
+    "conf": 93.0
+   },
+   {
+    "text": "The",
+    "line": 33,
+    "left": 101,
+    "top": 2648,
+    "width": 55,
+    "height": 26,
+    "conf": 96.0
+   },
+   {
+    "text": "original",
+    "line": 33,
+    "left": 169,
+    "top": 2648,
+    "width": 102,
+    "height": 33,
+    "conf": 95.0
+   },
+   {
+    "text": "receipt",
+    "line": 33,
+    "left": 286,
+    "top": 2650,
+    "width": 96,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "must",
+    "line": 33,
+    "left": 393,
+    "top": 2653,
+    "width": 69,
+    "height": 23,
+    "conf": 96.0
+   },
+   {
+    "text": "be",
+    "line": 33,
+    "left": 475,
+    "top": 2649,
+    "width": 34,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "presented",
+    "line": 33,
+    "left": 521,
+    "top": 2650,
+    "width": 140,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "2.",
+    "line": 34,
+    "left": 65,
+    "top": 2688,
+    "width": 25,
+    "height": 26,
+    "conf": 96.0
+   },
+   {
+    "text": "Exchange",
+    "line": 34,
+    "left": 105,
+    "top": 2687,
+    "width": 133,
+    "height": 33,
+    "conf": 96.0
+   },
+   {
+    "text": "is",
+    "line": 34,
+    "left": 252,
+    "top": 2690,
+    "width": 20,
+    "height": 24,
+    "conf": 96.0
+   },
+   {
+    "text": "done",
+    "line": 34,
+    "left": 286,
+    "top": 2688,
+    "width": 68,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "within",
+    "line": 34,
+    "left": 366,
+    "top": 2689,
+    "width": 82,
+    "height": 26,
+    "conf": 96.0
+   },
+   {
+    "text": "7",
+    "line": 34,
+    "left": 466,
+    "top": 2690,
+    "width": 15,
+    "height": 24,
+    "conf": 96.0
+   },
+   {
+    "text": "days",
+    "line": 34,
+    "left": 494,
+    "top": 2689,
+    "width": 63,
+    "height": 32,
+    "conf": 97.0
+   },
+   {
+    "text": "from",
+    "line": 34,
+    "left": 570,
+    "top": 2689,
+    "width": 64,
+    "height": 27,
+    "conf": 94.0
+   },
+   {
+    "text": "date",
+    "line": 34,
+    "left": 649,
+    "top": 2689,
+    "width": 61,
+    "height": 27,
+    "conf": 94.0
+   },
+   {
+    "text": "of",
+    "line": 34,
+    "left": 722,
+    "top": 2689,
+    "width": 28,
+    "height": 26,
+    "conf": 97.0
+   },
+   {
+    "text": "receipt",
+    "line": 34,
+    "left": 760,
+    "top": 2691,
+    "width": 96,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "2.",
+    "line": 35,
+    "left": 66,
+    "top": 2728,
+    "width": 24,
+    "height": 25,
+    "conf": 96.0
+   },
+   {
+    "text": "In",
+    "line": 35,
+    "left": 104,
+    "top": 2728,
+    "width": 27,
+    "height": 25,
+    "conf": 96.0
+   },
+   {
+    "text": "good",
+    "line": 35,
+    "left": 144,
+    "top": 2726,
+    "width": 69,
+    "height": 33,
+    "conf": 95.0
+   },
+   {
+    "text": "condition",
+    "line": 35,
+    "left": 227,
+    "top": 2727,
+    "width": 126,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "and",
+    "line": 35,
+    "left": 370,
+    "top": 2728,
+    "width": 51,
+    "height": 26,
+    "conf": 96.0
+   },
+   {
+    "text": "in",
+    "line": 35,
+    "left": 433,
+    "top": 2729,
+    "width": 23,
+    "height": 25,
+    "conf": 94.0
+   },
+   {
+    "text": "it's",
+    "line": 35,
+    "left": 469,
+    "top": 2729,
+    "width": 37,
+    "height": 25,
+    "conf": 94.0
+   },
+   {
+    "text": "original",
+    "line": 35,
+    "left": 520,
+    "top": 2728,
+    "width": 100,
+    "height": 33,
+    "conf": 93.0
+   },
+   {
+    "text": "pakcing",
+    "line": 35,
+    "left": 635,
+    "top": 2728,
+    "width": 107,
+    "height": 33,
+    "conf": 92.0
+   }
+  ],
+  "text": "OPAC MARKETING SDN BHD (1070687-M)\nJALAN MANIS 4 TAMAN SEGAR 56100 KL\nL: 03-91334364 FAX: 03-91310522\n.vivopac.com\n\u201cGST REG: 000565805056\nINVOICE\n'\n| Doc # : CS21539777\n| Date : 30/05/2017 10:18:02 AM\nPfomoter :\nTerminal: To2 Cashier: ME\nWDESCRIPTION PRICE Disc. ~~ AMOUNT TAX\u201d\nQTY RM RM CODE\n) 13 (10A) aan er eat\n1.00 PKT * 0.7500 075' \u201cSR\n26 x 33 (85HT) Red 7\n1.00 PKT * 8.0000 8.00 SR\n24 x 28 (75KT) Red\n>) 1.00 PKT \u2122 6.0000 6.00 SR\n' Price Label (PLAIN)\n7 } 2.00 ROLL * 1.5000 3.00 SR\nItem Count: 4 Ttem Qty: 5.00\n| Sub Total (Exclusive GST) : 17.75\nf GST 6% : 1.07\nae Rounding Ad). : -0.02\nRounded Total (RM): 18.80\nCash 20,00\nCash Change 1.20\nSummary Amount(RM) Tax(RM)\n@ 6 % 17.70 1.07\nTerms & Conditions\nGoods sold are not refundable with cash.\n| For excharige of goods sold the following apply:\n1. The original receipt must be presented\n2. Exchange is done within 7 days from date of receipt\n2. In good condition and in it's original pakcing",
+  "expected_total": 18.8,
+  "merchant": "JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+  "date": "2017-05-30",
+  "total": 17.75,
+  "confidence": 0.891,
+  "journal": {
+   "date": "2017-05-30",
+   "memo": "JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+   "lines": [
+    {
+     "account": "6900",
+     "name": "General expense",
+     "debit": 16.68,
+     "credit": 0.0
+    },
+    {
+     "account": "1400",
+     "name": "Input tax receivable",
+     "debit": 1.07,
+     "credit": 0.0
+    },
+    {
+     "account": "1010",
+     "name": "Cash on hand",
+     "debit": 0.0,
+     "credit": 17.75
+    }
+   ],
+   "balanced": true,
+   "classification": "no keyword matched, default account"
+  }
+ },
+ {
+  "id": "154",
+  "tokens": [
+   {
+    "text": "KHE",
+    "line": 0,
+    "left": 96,
+    "top": 139,
+    "width": 60,
+    "height": 23,
+    "conf": 90.0
+   },
+   {
+    "text": "ELECTRICAL",
+    "line": 0,
+    "left": 168,
+    "top": 139,
+    "width": 189,
+    "height": 24,
+    "conf": 96.0
+   },
+   {
+    "text": "TRADING",
+    "line": 0,
+    "left": 368,
+    "top": 140,
+    "width": 133,
+    "height": 23,
+    "conf": 96.0
+   },
+   {
+    "text": "(001465242-V)",
+    "line": 1,
+    "left": 224,
+    "top": 167,
+    "width": 151,
+    "height": 24,
+    "conf": 82.0
+   },
+   {
+    "text": "33-G",
+    "line": 2,
+    "left": 183,
+    "top": 202,
+    "width": 50,
+    "height": 20,
+    "conf": 89.0
+   },
+   {
+    "text": "JALAN",
+    "line": 2,
+    "left": 240,
+    "top": 202,
+    "width": 68,
+    "height": 20,
+    "conf": 92.0
+   },
+   {
+    "text": "MAJU",
+    "line": 2,
+    "left": 318,
+    "top": 202,
+    "width": 58,
+    "height": 21,
+    "conf": 88.0
+   },
+   {
+    "text": "3/1",
+    "line": 2,
+    "left": 384,
+    "top": 202,
+    "width": 28,
+    "height": 20,
+    "conf": 93.0
+   },
+   {
+    "text": "TAMAN",
+    "line": 3,
+    "left": 178,
+    "top": 234,
+    "width": 76,
+    "height": 22,
+    "conf": 91.0
+   },
+   {
+    "text": "LEMBAH",
+    "line": 3,
+    "left": 263,
+    "top": 235,
+    "width": 89,
+    "height": 21,
+    "conf": 79.0
+   },
+   {
+    "text": "MAJU",
+    "line": 3,
+    "left": 361,
+    "top": 235,
+    "width": 58,
+    "height": 21,
+    "conf": 90.0
+   },
+   {
+    "text": "CHERAS,",
+    "line": 4,
+    "left": 198,
+    "top": 266,
+    "width": 98,
+    "height": 22,
+    "conf": 88.0
+   },
+   {
+    "text": "56100",
+    "line": 4,
+    "left": 304,
+    "top": 266,
+    "width": 62,
+    "height": 20,
+    "conf": 78.0
+   },
+   {
+    "text": "KL",
+    "line": 4,
+    "left": 375,
+    "top": 267,
+    "width": 25,
+    "height": 19,
+    "conf": 96.0
+   },
+   {
+    "text": ")",
+    "line": 4,
+    "left": 598,
+    "top": 262,
+    "width": 8,
+    "height": 39,
+    "conf": 0.0
+   },
+   {
+    "text": "TEL",
+    "line": 5,
+    "left": 85,
+    "top": 300,
+    "width": 141,
+    "height": 20,
+    "conf": 80.0
+   },
+   {
+    "text": ":",
+    "line": 5,
+    "left": 123,
+    "top": 296,
+    "width": 17,
+    "height": 32,
+    "conf": 79.0
+   },
+   {
+    "text": "03-4296",
+    "line": 5,
+    "left": 139,
+    "top": 300,
+    "width": 87,
+    "height": 20,
+    "conf": 29.0
+   },
+   {
+    "text": "0133",
+    "line": 5,
+    "left": 234,
+    "top": 300,
+    "width": 49,
+    "height": 19,
+    "conf": 29.0
+   },
+   {
+    "text": "FAX:",
+    "line": 5,
+    "left": 315,
+    "top": 296,
+    "width": 51,
+    "height": 32,
+    "conf": 86.0
+   },
+   {
+    "text": "03-4296",
+    "line": 5,
+    "left": 375,
+    "top": 300,
+    "width": 82,
+    "height": 19,
+    "conf": 94.0
+   },
+   {
+    "text": "8869",
+    "line": 5,
+    "left": 465,
+    "top": 300,
+    "width": 50,
+    "height": 18,
+    "conf": 96.0
+   },
+   {
+    "text": "KHES3G@HOTMAIL.COM",
+    "line": 6,
+    "left": 166,
+    "top": 326,
+    "width": 267,
+    "height": 33,
+    "conf": 37.0
+   },
+   {
+    "text": "|",
+    "line": 6,
+    "left": 599,
+    "top": 323,
+    "width": 6,
+    "height": 34,
+    "conf": 41.0
+   },
+   {
+    "text": "GST",
+    "line": 7,
+    "left": 178,
+    "top": 365,
+    "width": 45,
+    "height": 18,
+    "conf": 88.0
+   },
+   {
+    "text": "ID",
+    "line": 7,
+    "left": 231,
+    "top": 365,
+    "width": 20,
+    "height": 17,
+    "conf": 86.0
+   },
+   {
+    "text": ":",
+    "line": 7,
+    "left": 259,
+    "top": 368,
+    "width": 3,
+    "height": 14,
+    "conf": 66.0
+   },
+   {
+    "text": "000143474688",
+    "line": 7,
+    "left": 270,
+    "top": 364,
+    "width": 151,
+    "height": 19,
+    "conf": 66.0
+   },
+   {
+    "text": "eens",
+    "line": 8,
+    "left": 15,
+    "top": 424,
+    "width": 51,
+    "height": 3,
+    "conf": 0.0
+   },
+   {
+    "text": "DAK",
+    "line": 8,
+    "left": 221,
+    "top": 398,
+    "width": 47,
+    "height": 40,
+    "conf": 34.0
+   },
+   {
+    "text": "INVOICE",
+    "line": 8,
+    "left": 267,
+    "top": 398,
+    "width": 118,
+    "height": 40,
+    "conf": 53.0
+   },
+   {
+    "text": "Bill",
+    "line": 9,
+    "left": 25,
+    "top": 431,
+    "width": 25,
+    "height": 21,
+    "conf": 95.0
+   },
+   {
+    "text": "To",
+    "line": 9,
+    "left": 57,
+    "top": 427,
+    "width": 18,
+    "height": 34,
+    "conf": 92.0
+   },
+   {
+    "text": ":",
+    "line": 9,
+    "left": 80,
+    "top": 437,
+    "width": 12,
+    "height": 14,
+    "conf": 86.0
+   },
+   {
+    "text": "CASH",
+    "line": 10,
+    "left": 24,
+    "top": 468,
+    "width": 62,
+    "height": 19,
+    "conf": 94.0
+   },
+   {
+    "text": "\u201cBac",
+    "line": 11,
+    "left": 1,
+    "top": 492,
+    "width": 63,
+    "height": 40,
+    "conf": 0.0
+   },
+   {
+    "text": "No.",
+    "line": 11,
+    "left": 67,
+    "top": 497,
+    "width": 37,
+    "height": 24,
+    "conf": 0.0
+   },
+   {
+    "text": "~~",
+    "line": 11,
+    "left": 114,
+    "top": 492,
+    "width": 41,
+    "height": 40,
+    "conf": 0.0
+   },
+   {
+    "text": "S",
+    "line": 11,
+    "left": 166,
+    "top": 505,
+    "width": 3,
+    "height": 16,
+    "conf": 0.0
+   },
+   {
+    "text": "CS00058953\u00b0",
+    "line": 11,
+    "left": 185,
+    "top": 496,
+    "width": 262,
+    "height": 25,
+    "conf": 24.0
+   },
+   {
+    "text": "Date:",
+    "line": 11,
+    "left": 384,
+    "top": 492,
+    "width": 71,
+    "height": 40,
+    "conf": 44.0
+   },
+   {
+    "text": "22/03/2078",
+    "line": 11,
+    "left": 463,
+    "top": 497,
+    "width": 118,
+    "height": 25,
+    "conf": 39.0
+   },
+   {
+    "text": "Cashier",
+    "line": 12,
+    "left": 24,
+    "top": 532,
+    "width": 78,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": ":",
+    "line": 12,
+    "left": 166,
+    "top": 541,
+    "width": 3,
+    "height": 15,
+    "conf": 86.0
+   },
+   {
+    "text": "USER",
+    "line": 12,
+    "left": 187,
+    "top": 536,
+    "width": 60,
+    "height": 19,
+    "conf": 96.0
+   },
+   {
+    "text": "Time\u2019",
+    "line": 12,
+    "left": 393,
+    "top": 536,
+    "width": 53,
+    "height": 20,
+    "conf": 74.0
+   },
+   {
+    "text": "10:18:00",
+    "line": 12,
+    "left": 465,
+    "top": 536,
+    "width": 85,
+    "height": 19,
+    "conf": 87.0
+   },
+   {
+    "text": "Salesperson",
+    "line": 13,
+    "left": 24,
+    "top": 571,
+    "width": 124,
+    "height": 25,
+    "conf": 91.0
+   },
+   {
+    "text": ":",
+    "line": 13,
+    "left": 167,
+    "top": 575,
+    "width": 2,
+    "height": 15,
+    "conf": 26.0
+   },
+   {
+    "text": "002",
+    "line": 13,
+    "left": 187,
+    "top": 571,
+    "width": 37,
+    "height": 19,
+    "conf": 96.0
+   },
+   {
+    "text": "Ref.",
+    "line": 13,
+    "left": 402,
+    "top": 571,
+    "width": 45,
+    "height": 20,
+    "conf": 0.0
+   },
+   {
+    "text": "(GST)",
+    "line": 14,
+    "left": 347,
+    "top": 612,
+    "width": 53,
+    "height": 35,
+    "conf": 93.0
+   },
+   {
+    "text": "(GST)",
+    "line": 14,
+    "left": 462,
+    "top": 619,
+    "width": 53,
+    "height": 21,
+    "conf": 94.0
+   },
+   {
+    "text": "ten",
+    "line": 15,
+    "left": 16,
+    "top": 644,
+    "width": 51,
+    "height": 23,
+    "conf": 43.0
+   },
+   {
+    "text": "ty",
+    "line": 15,
+    "left": 185,
+    "top": 644,
+    "width": 41,
+    "height": 23,
+    "conf": 43.0
+   },
+   {
+    "text": "SiPrice_SiPrice",
+    "line": 15,
+    "left": 245,
+    "top": 641,
+    "width": 337,
+    "height": 26,
+    "conf": 0.0
+   },
+   {
+    "text": "Amount",
+    "line": 15,
+    "left": 435,
+    "top": 637,
+    "width": 84,
+    "height": 40,
+    "conf": 54.0
+   },
+   {
+    "text": "Tax",
+    "line": 15,
+    "left": 542,
+    "top": 637,
+    "width": 40,
+    "height": 40,
+    "conf": 91.0
+   },
+   {
+    "text": "1113",
+    "line": 16,
+    "left": 26,
+    "top": 673,
+    "width": 40,
+    "height": 17,
+    "conf": 87.0
+   },
+   {
+    "text": "2",
+    "line": 16,
+    "left": 197,
+    "top": 672,
+    "width": 10,
+    "height": 17,
+    "conf": 40.0
+   },
+   {
+    "text": "48.00",
+    "line": 16,
+    "left": 260,
+    "top": 671,
+    "width": 49,
+    "height": 18,
+    "conf": 68.0
+   },
+   {
+    "text": "50.88",
+    "line": 16,
+    "left": 349,
+    "top": 671,
+    "width": 48,
+    "height": 17,
+    "conf": 38.0
+   },
+   {
+    "text": "101.76",
+    "line": 16,
+    "left": 459,
+    "top": 671,
+    "width": 58,
+    "height": 17,
+    "conf": 63.0
+   },
+   {
+    "text": "SR",
+    "line": 16,
+    "left": 556,
+    "top": 671,
+    "width": 25,
+    "height": 17,
+    "conf": 54.0
+   },
+   {
+    "text": "105W",
+    "line": 17,
+    "left": 26,
+    "top": 704,
+    "width": 49,
+    "height": 16,
+    "conf": 90.0
+   },
+   {
+    "text": "\u00a327",
+    "line": 17,
+    "left": 82,
+    "top": 704,
+    "width": 32,
+    "height": 16,
+    "conf": 81.0
+   },
+   {
+    "text": "PLCE",
+    "line": 17,
+    "left": 123,
+    "top": 704,
+    "width": 48,
+    "height": 17,
+    "conf": 91.0
+   },
+   {
+    "text": "TUBE",
+    "line": 17,
+    "left": 177,
+    "top": 704,
+    "width": 50,
+    "height": 16,
+    "conf": 96.0
+   },
+   {
+    "text": "\u201c\u201cfola@y:",
+    "line": 18,
+    "left": 16,
+    "top": 726,
+    "width": 138,
+    "height": 37,
+    "conf": 0.0
+   },
+   {
+    "text": "2",
+    "line": 18,
+    "left": 163,
+    "top": 731,
+    "width": 75,
+    "height": 23,
+    "conf": 68.0
+   },
+   {
+    "text": "10176",
+    "line": 18,
+    "left": 440,
+    "top": 726,
+    "width": 90,
+    "height": 37,
+    "conf": 16.0
+   },
+   {
+    "text": "Total",
+    "line": 19,
+    "left": 105,
+    "top": 787,
+    "width": 48,
+    "height": 20,
+    "conf": 96.0
+   },
+   {
+    "text": "Sales",
+    "line": 19,
+    "left": 160,
+    "top": 788,
+    "width": 54,
+    "height": 19,
+    "conf": 95.0
+   },
+   {
+    "text": "(Excluding",
+    "line": 19,
+    "left": 222,
+    "top": 787,
+    "width": 100,
+    "height": 25,
+    "conf": 95.0
+   },
+   {
+    "text": "GST)",
+    "line": 19,
+    "left": 329,
+    "top": 787,
+    "width": 52,
+    "height": 24,
+    "conf": 77.0
+   },
+   {
+    "text": ":",
+    "line": 19,
+    "left": 400,
+    "top": 792,
+    "width": 3,
+    "height": 16,
+    "conf": 65.0
+   },
+   {
+    "text": "96.00",
+    "line": 19,
+    "left": 465,
+    "top": 788,
+    "width": 55,
+    "height": 19,
+    "conf": 95.0
+   },
+   {
+    "text": "Discount",
+    "line": 20,
+    "left": 297,
+    "top": 829,
+    "width": 86,
+    "height": 21,
+    "conf": 77.0
+   },
+   {
+    "text": ":",
+    "line": 20,
+    "left": 401,
+    "top": 834,
+    "width": 2,
+    "height": 15,
+    "conf": 77.0
+   },
+   {
+    "text": "0.00",
+    "line": 20,
+    "left": 478,
+    "top": 829,
+    "width": 42,
+    "height": 20,
+    "conf": 96.0
+   },
+   {
+    "text": "Total",
+    "line": 21,
+    "left": 283,
+    "top": 869,
+    "width": 48,
+    "height": 20,
+    "conf": 49.0
+   },
+   {
+    "text": "GST",
+    "line": 21,
+    "left": 339,
+    "top": 869,
+    "width": 44,
+    "height": 19,
+    "conf": 66.0
+   },
+   {
+    "text": ":",
+    "line": 21,
+    "left": 401,
+    "top": 875,
+    "width": 3,
+    "height": 14,
+    "conf": 66.0
+   },
+   {
+    "text": "5.76",
+    "line": 21,
+    "left": 478,
+    "top": 870,
+    "width": 42,
+    "height": 20,
+    "conf": 56.0
+   },
+   {
+    "text": "Rounding",
+    "line": 22,
+    "left": 291,
+    "top": 910,
+    "width": 91,
+    "height": 24,
+    "conf": 86.0
+   },
+   {
+    "text": ":",
+    "line": 22,
+    "left": 401,
+    "top": 915,
+    "width": 3,
+    "height": 14,
+    "conf": 65.0
+   },
+   {
+    "text": "~0.01",
+    "line": 22,
+    "left": 469,
+    "top": 910,
+    "width": 48,
+    "height": 20,
+    "conf": 70.0
+   },
+   {
+    "text": "Total",
+    "line": 23,
+    "left": 63,
+    "top": 952,
+    "width": 53,
+    "height": 20,
+    "conf": 96.0
+   },
+   {
+    "text": "Sales",
+    "line": 23,
+    "left": 124,
+    "top": 952,
+    "width": 58,
+    "height": 19,
+    "conf": 94.0
+   },
+   {
+    "text": "(Inclusive",
+    "line": 23,
+    "left": 190,
+    "top": 951,
+    "width": 194,
+    "height": 24,
+    "conf": 88.0
+   },
+   {
+    "text": "of",
+    "line": 23,
+    "left": 301,
+    "top": 946,
+    "width": 33,
+    "height": 33,
+    "conf": 96.0
+   },
+   {
+    "text": "GST)",
+    "line": 23,
+    "left": 334,
+    "top": 951,
+    "width": 50,
+    "height": 24,
+    "conf": 72.0
+   },
+   {
+    "text": ";",
+    "line": 23,
+    "left": 401,
+    "top": 956,
+    "width": 4,
+    "height": 13,
+    "conf": 72.0
+   },
+   {
+    "text": "101.75",
+    "line": 23,
+    "left": 453,
+    "top": 950,
+    "width": 67,
+    "height": 18,
+    "conf": 12.0
+   },
+   {
+    "text": "CASH",
+    "line": 24,
+    "left": 319,
+    "top": 989,
+    "width": 62,
+    "height": 19,
+    "conf": 92.0
+   },
+   {
+    "text": ":",
+    "line": 24,
+    "left": 401,
+    "top": 994,
+    "width": 3,
+    "height": 13,
+    "conf": 68.0
+   },
+   {
+    "text": "101.75",
+    "line": 24,
+    "left": 453,
+    "top": 988,
+    "width": 67,
+    "height": 18,
+    "conf": 86.0
+   },
+   {
+    "text": "Change",
+    "line": 25,
+    "left": 299,
+    "top": 1018,
+    "width": 84,
+    "height": 23,
+    "conf": 92.0
+   },
+   {
+    "text": ";",
+    "line": 25,
+    "left": 401,
+    "top": 1023,
+    "width": 3,
+    "height": 14,
+    "conf": 72.0
+   },
+   {
+    "text": "0,00",
+    "line": 25,
+    "left": 477,
+    "top": 1017,
+    "width": 43,
+    "height": 18,
+    "conf": 80.0
+   },
+   {
+    "text": "\u2018SSTSUMNARY",
+    "line": 26,
+    "left": 58,
+    "top": 1084,
+    "width": 181,
+    "height": 26,
+    "conf": 47.0
+   },
+   {
+    "text": "=~",
+    "line": 26,
+    "left": 250,
+    "top": 1079,
+    "width": 94,
+    "height": 40,
+    "conf": 6.0
+   },
+   {
+    "text": "s\u2014~C=\u2018C:;;:;~*~\u2122\u201dW",
+    "line": 26,
+    "left": 390,
+    "top": 1079,
+    "width": 156,
+    "height": 40,
+    "conf": 0.0
+   },
+   {
+    "text": "Tax",
+    "line": 27,
+    "left": 69,
+    "top": 1124,
+    "width": 40,
+    "height": 35,
+    "conf": 96.0
+   },
+   {
+    "text": "Code",
+    "line": 27,
+    "left": 108,
+    "top": 1124,
+    "width": 62,
+    "height": 35,
+    "conf": 95.0
+   },
+   {
+    "text": "%",
+    "line": 27,
+    "left": 234,
+    "top": 1127,
+    "width": 18,
+    "height": 22,
+    "conf": 84.0
+   },
+   {
+    "text": "Ami(RM)",
+    "line": 27,
+    "left": 311,
+    "top": 1127,
+    "width": 100,
+    "height": 24,
+    "conf": 64.0
+   },
+   {
+    "text": "Tax",
+    "line": 27,
+    "left": 452,
+    "top": 1122,
+    "width": 49,
+    "height": 38,
+    "conf": 67.0
+   },
+   {
+    "text": "(RM)",
+    "line": 27,
+    "left": 500,
+    "top": 1122,
+    "width": 58,
+    "height": 38,
+    "conf": 78.0
+   },
+   {
+    "text": "SR",
+    "line": 28,
+    "left": 70,
+    "top": 1158,
+    "width": 28,
+    "height": 18,
+    "conf": 94.0
+   },
+   {
+    "text": "6",
+    "line": 28,
+    "left": 237,
+    "top": 1157,
+    "width": 11,
+    "height": 17,
+    "conf": 96.0
+   },
+   {
+    "text": "96,00",
+    "line": 28,
+    "left": 355,
+    "top": 1156,
+    "width": 55,
+    "height": 18,
+    "conf": 70.0
+   },
+   {
+    "text": "6.76",
+    "line": 28,
+    "left": 515,
+    "top": 1156,
+    "width": 42,
+    "height": 18,
+    "conf": 73.0
+   },
+   {
+    "text": "|___",
+    "line": 29,
+    "left": 58,
+    "top": 1215,
+    "width": 62,
+    "height": 4,
+    "conf": 0.0
+   },
+   {
+    "text": "Total:",
+    "line": 29,
+    "left": 186,
+    "top": 1185,
+    "width": 88,
+    "height": 44,
+    "conf": 0.0
+   },
+   {
+    "text": "96.00",
+    "line": 29,
+    "left": 340,
+    "top": 1185,
+    "width": 69,
+    "height": 44,
+    "conf": 34.0
+   },
+   {
+    "text": "\u00ab5.78",
+    "line": 29,
+    "left": 501,
+    "top": 1185,
+    "width": 55,
+    "height": 44,
+    "conf": 34.0
+   },
+   {
+    "text": "GOODS",
+    "line": 30,
+    "left": 60,
+    "top": 1248,
+    "width": 72,
+    "height": 17,
+    "conf": 96.0
+   },
+   {
+    "text": "SOLD",
+    "line": 30,
+    "left": 138,
+    "top": 1248,
+    "width": 52,
+    "height": 17,
+    "conf": 95.0
+   },
+   {
+    "text": "ARE",
+    "line": 30,
+    "left": 197,
+    "top": 1248,
+    "width": 39,
+    "height": 17,
+    "conf": 86.0
+   },
+   {
+    "text": "NOT",
+    "line": 30,
+    "left": 243,
+    "top": 1247,
+    "width": 40,
+    "height": 17,
+    "conf": 86.0
+   },
+   {
+    "text": "RETURNABLE,",
+    "line": 30,
+    "left": 290,
+    "top": 1246,
+    "width": 129,
+    "height": 19,
+    "conf": 96.0
+   },
+   {
+    "text": "THANK",
+    "line": 30,
+    "left": 426,
+    "top": 1246,
+    "width": 63,
+    "height": 18,
+    "conf": 89.0
+   },
+   {
+    "text": "YOU,",
+    "line": 30,
+    "left": 495,
+    "top": 1246,
+    "width": 47,
+    "height": 17,
+    "conf": 57.0
+   },
+   {
+    "text": "_\u00ab",
+    "line": 30,
+    "left": 594,
+    "top": 1254,
+    "width": 13,
+    "height": 11,
+    "conf": 36.0
+   }
+  ],
+  "text": "KHE ELECTRICAL TRADING\n(001465242-V)\n33-G JALAN MAJU 3/1\nTAMAN LEMBAH MAJU\nCHERAS, 56100 KL )\nTEL : 03-4296 0133 FAX: 03-4296 8869\nKHES3G@HOTMAIL.COM |\nGST ID : 000143474688\neens DAK INVOICE\nBill To :\nCASH\n\u201cBac No. ~~ S CS00058953\u00b0 Date: 22/03/2078\nCashier : USER Time\u2019 10:18:00\nSalesperson : 002 Ref.\n(GST) (GST)\nten ty SiPrice_SiPrice Amount Tax\n1113 2 48.00 50.88 101.76 SR\n105W \u00a327 PLCE TUBE\n\u201c\u201cfola@y: 2 10176\nTotal Sales (Excluding GST) : 96.00\nDiscount : 0.00\nTotal GST : 5.76\nRounding : ~0.01\nTotal Sales (Inclusive of GST) ; 101.75\nCASH : 101.75\nChange ; 0,00\n\u2018SSTSUMNARY =~ s\u2014~C=\u2018C:;;:;~*~\u2122\u201dW\nTax Code % Ami(RM) Tax (RM)\nSR 6 96,00 6.76\n|___ Total: 96.00 \u00ab5.78\nGOODS SOLD ARE NOT RETURNABLE, THANK YOU, _\u00ab",
+  "expected_total": 101.75,
+  "merchant": "KHE ELECTRICAL TRADING",
+  "date": null,
+  "total": 101.75,
+  "confidence": 0.904,
+  "journal": {
+   "date": null,
+   "memo": "KHE ELECTRICAL TRADING",
+   "lines": [
+    {
+     "account": "6500",
+     "name": "Hardware & maintenance",
+     "debit": 95.99,
+     "credit": 0.0
+    },
+    {
+     "account": "1400",
+     "name": "Input tax receivable",
+     "debit": 5.76,
+     "credit": 0.0
+    },
+    {
+     "account": "1010",
+     "name": "Cash on hand",
+     "debit": 0.0,
+     "credit": 101.75
+    }
+   ],
+   "balanced": true,
+   "classification": "matched 'trading'"
+  }
+ },
+ {
+  "id": "066",
+  "tokens": [
+   {
+    "text": "PASARAYA",
+    "line": 0,
+    "left": 134,
+    "top": 190,
+    "width": 255,
+    "height": 39,
+    "conf": 90.0
+   },
+   {
+    "text": "BORONG",
+    "line": 0,
+    "left": 406,
+    "top": 190,
+    "width": 216,
+    "height": 39,
+    "conf": 90.0
+   },
+   {
+    "text": "PINTAR",
+    "line": 0,
+    "left": 642,
+    "top": 190,
+    "width": 176,
+    "height": 39,
+    "conf": 91.0
+   },
+   {
+    "text": "SDN",
+    "line": 1,
+    "left": 361,
+    "top": 251,
+    "width": 102,
+    "height": 39,
+    "conf": 96.0
+   },
+   {
+    "text": "BHD",
+    "line": 1,
+    "left": 484,
+    "top": 251,
+    "width": 104,
+    "height": 39,
+    "conf": 95.0
+   },
+   {
+    "text": "BR",
+    "line": 2,
+    "left": 319,
+    "top": 309,
+    "width": 52,
+    "height": 32,
+    "conf": 93.0
+   },
+   {
+    "text": "No.:",
+    "line": 2,
+    "left": 389,
+    "top": 310,
+    "width": 67,
+    "height": 31,
+    "conf": 65.0
+   },
+   {
+    "text": "(124525-H)",
+    "line": 2,
+    "left": 474,
+    "top": 314,
+    "width": 173,
+    "height": 32,
+    "conf": 85.0
+   },
+   {
+    "text": "NO",
+    "line": 3,
+    "left": 126,
+    "top": 354,
+    "width": 47,
+    "height": 27,
+    "conf": 90.0
+   },
+   {
+    "text": "19-G&19-1&19-2",
+    "line": 3,
+    "left": 188,
+    "top": 354,
+    "width": 253,
+    "height": 27,
+    "conf": 88.0
+   },
+   {
+    "text": "JALAN",
+    "line": 3,
+    "left": 461,
+    "top": 354,
+    "width": 102,
+    "height": 28,
+    "conf": 93.0
+   },
+   {
+    "text": "TASIK",
+    "line": 3,
+    "left": 576,
+    "top": 354,
+    "width": 91,
+    "height": 28,
+    "conf": 91.0
+   },
+   {
+    "text": "UTAMA",
+    "line": 3,
+    "left": 679,
+    "top": 354,
+    "width": 112,
+    "height": 28,
+    "conf": 90.0
+   },
+   {
+    "text": "4,",
+    "line": 3,
+    "left": 800,
+    "top": 355,
+    "width": 23,
+    "height": 29,
+    "conf": 94.0
+   },
+   {
+    "text": "MEDAN",
+    "line": 4,
+    "left": 252,
+    "top": 395,
+    "width": 117,
+    "height": 27,
+    "conf": 92.0
+   },
+   {
+    "text": "NIAGA",
+    "line": 4,
+    "left": 383,
+    "top": 394,
+    "width": 102,
+    "height": 27,
+    "conf": 92.0
+   },
+   {
+    "text": "TASIK",
+    "line": 4,
+    "left": 494,
+    "top": 394,
+    "width": 91,
+    "height": 27,
+    "conf": 92.0
+   },
+   {
+    "text": "DAMA!",
+    "line": 4,
+    "left": 597,
+    "top": 394,
+    "width": 100,
+    "height": 28,
+    "conf": 34.0
+   },
+   {
+    "text": "016-5498845,",
+    "line": 5,
+    "left": 370,
+    "top": 449,
+    "width": 208,
+    "height": 29,
+    "conf": 87.0
+   },
+   {
+    "text": "GST",
+    "line": 6,
+    "left": 403,
+    "top": 505,
+    "width": 66,
+    "height": 26,
+    "conf": 94.0
+   },
+   {
+    "text": "No.",
+    "line": 6,
+    "left": 482,
+    "top": 506,
+    "width": 41,
+    "height": 25,
+    "conf": 41.0
+   },
+   {
+    "text": ":",
+    "line": 6,
+    "left": 529,
+    "top": 501,
+    "width": 13,
+    "height": 39,
+    "conf": 41.0
+   },
+   {
+    "text": "14/03/2018",
+    "line": 7,
+    "left": 287,
+    "top": 586,
+    "width": 180,
+    "height": 29,
+    "conf": 91.0
+   },
+   {
+    "text": "557:07PM",
+    "line": 7,
+    "left": 491,
+    "top": 586,
+    "width": 176,
+    "height": 29,
+    "conf": 25.0
+   },
+   {
+    "text": "TAX",
+    "line": 8,
+    "left": 272,
+    "top": 640,
+    "width": 123,
+    "height": 51,
+    "conf": 96.0
+   },
+   {
+    "text": "INVOICE",
+    "line": 8,
+    "left": 420,
+    "top": 640,
+    "width": 262,
+    "height": 51,
+    "conf": 95.0
+   },
+   {
+    "text": "TRN:",
+    "line": 9,
+    "left": 95,
+    "top": 710,
+    "width": 111,
+    "height": 39,
+    "conf": 91.0
+   },
+   {
+    "text": "CROO08964",
+    "line": 9,
+    "left": 226,
+    "top": 709,
+    "width": 265,
+    "height": 40,
+    "conf": 52.0
+   },
+   {
+    "text": "COUNTER",
+    "line": 10,
+    "left": 95,
+    "top": 783,
+    "width": 197,
+    "height": 32,
+    "conf": 95.0
+   },
+   {
+    "text": "3",
+    "line": 10,
+    "left": 308,
+    "top": 783,
+    "width": 19,
+    "height": 31,
+    "conf": 95.0
+   },
+   {
+    "text": "CASHIER:",
+    "line": 10,
+    "left": 631,
+    "top": 784,
+    "width": 189,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "1",
+    "line": 10,
+    "left": 840,
+    "top": 785,
+    "width": 12,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "QTY",
+    "line": 11,
+    "left": 95,
+    "top": 866,
+    "width": 69,
+    "height": 29,
+    "conf": 92.0
+   },
+   {
+    "text": "UOM",
+    "line": 11,
+    "left": 180,
+    "top": 866,
+    "width": 80,
+    "height": 29,
+    "conf": 90.0
+   },
+   {
+    "text": "UNITAmt",
+    "line": 11,
+    "left": 359,
+    "top": 867,
+    "width": 150,
+    "height": 28,
+    "conf": 91.0
+   },
+   {
+    "text": "Exe.",
+    "line": 11,
+    "left": 532,
+    "top": 867,
+    "width": 56,
+    "height": 28,
+    "conf": 83.0
+   },
+   {
+    "text": "Amt",
+    "line": 11,
+    "left": 617,
+    "top": 867,
+    "width": 65,
+    "height": 29,
+    "conf": 95.0
+   },
+   {
+    "text": "Inc.",
+    "line": 11,
+    "left": 706,
+    "top": 869,
+    "width": 51,
+    "height": 27,
+    "conf": 95.0
+   },
+   {
+    "text": "GST",
+    "line": 11,
+    "left": 788,
+    "top": 868,
+    "width": 72,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "Price",
+    "line": 12,
+    "left": 345,
+    "top": 905,
+    "width": 93,
+    "height": 42,
+    "conf": 96.0
+   },
+   {
+    "text": "Tax",
+    "line": 12,
+    "left": 548,
+    "top": 910,
+    "width": 51,
+    "height": 28,
+    "conf": 93.0
+   },
+   {
+    "text": "Tax",
+    "line": 12,
+    "left": 709,
+    "top": 910,
+    "width": 52,
+    "height": 29,
+    "conf": 96.0
+   },
+   {
+    "text": "Code",
+    "line": 12,
+    "left": 773,
+    "top": 910,
+    "width": 86,
+    "height": 29,
+    "conf": 95.0
+   },
+   {
+    "text": "|",
+    "line": 13,
+    "left": 0,
+    "top": 964,
+    "width": 1,
+    "height": 36,
+    "conf": 78.0
+   },
+   {
+    "text": "WALL'S",
+    "line": 13,
+    "left": 95,
+    "top": 975,
+    "width": 139,
+    "height": 29,
+    "conf": 81.0
+   },
+   {
+    "text": "TOPTEN",
+    "line": 13,
+    "left": 251,
+    "top": 976,
+    "width": 152,
+    "height": 29,
+    "conf": 89.0
+   },
+   {
+    "text": "CHOCOLATE",
+    "line": 13,
+    "left": 418,
+    "top": 976,
+    "width": 236,
+    "height": 30,
+    "conf": 93.0
+   },
+   {
+    "text": "73ML",
+    "line": 13,
+    "left": 672,
+    "top": 977,
+    "width": 94,
+    "height": 29,
+    "conf": 90.0
+   },
+   {
+    "text": "1",
+    "line": 14,
+    "left": 110,
+    "top": 1023,
+    "width": 10,
+    "height": 27,
+    "conf": 82.0
+   },
+   {
+    "text": "WALK",
+    "line": 14,
+    "left": 179,
+    "top": 1023,
+    "width": 99,
+    "height": 28,
+    "conf": 90.0
+   },
+   {
+    "text": "1.60",
+    "line": 14,
+    "left": 370,
+    "top": 1023,
+    "width": 65,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "1.60",
+    "line": 14,
+    "left": 532,
+    "top": 1024,
+    "width": 63,
+    "height": 27,
+    "conf": 95.0
+   },
+   {
+    "text": "1.60",
+    "line": 14,
+    "left": 693,
+    "top": 1024,
+    "width": 68,
+    "height": 28,
+    "conf": 93.0
+   },
+   {
+    "text": "ZRL",
+    "line": 14,
+    "left": 792,
+    "top": 1024,
+    "width": 66,
+    "height": 28,
+    "conf": 91.0
+   },
+   {
+    "text": "WALL'S",
+    "line": 15,
+    "left": 95,
+    "top": 1087,
+    "width": 139,
+    "height": 29,
+    "conf": 93.0
+   },
+   {
+    "text": "TOPTEN",
+    "line": 15,
+    "left": 252,
+    "top": 1088,
+    "width": 151,
+    "height": 29,
+    "conf": 89.0
+   },
+   {
+    "text": "CHOCOLATE",
+    "line": 15,
+    "left": 419,
+    "top": 1088,
+    "width": 236,
+    "height": 30,
+    "conf": 93.0
+   },
+   {
+    "text": "73ML",
+    "line": 15,
+    "left": 672,
+    "top": 1089,
+    "width": 95,
+    "height": 29,
+    "conf": 92.0
+   },
+   {
+    "text": "1",
+    "line": 16,
+    "left": 109,
+    "top": 1136,
+    "width": 10,
+    "height": 28,
+    "conf": 63.0
+   },
+   {
+    "text": "WALK",
+    "line": 16,
+    "left": 178,
+    "top": 1136,
+    "width": 100,
+    "height": 29,
+    "conf": 83.0
+   },
+   {
+    "text": "1",
+    "line": 16,
+    "left": 371,
+    "top": 1137,
+    "width": 10,
+    "height": 28,
+    "conf": 71.0
+   },
+   {
+    "text": "60",
+    "line": 16,
+    "left": 400,
+    "top": 1137,
+    "width": 38,
+    "height": 28,
+    "conf": 71.0
+   },
+   {
+    "text": "1.60",
+    "line": 16,
+    "left": 533,
+    "top": 1137,
+    "width": 67,
+    "height": 29,
+    "conf": 95.0
+   },
+   {
+    "text": "1.60",
+    "line": 16,
+    "left": 694,
+    "top": 1138,
+    "width": 68,
+    "height": 28,
+    "conf": 81.0
+   },
+   {
+    "text": "ZRL",
+    "line": 16,
+    "left": 793,
+    "top": 1138,
+    "width": 66,
+    "height": 29,
+    "conf": 91.0
+   },
+   {
+    "text": "MAGNUM",
+    "line": 17,
+    "left": 97,
+    "top": 1199,
+    "width": 171,
+    "height": 29,
+    "conf": 96.0
+   },
+   {
+    "text": "ALMOND",
+    "line": 17,
+    "left": 284,
+    "top": 1200,
+    "width": 164,
+    "height": 29,
+    "conf": 93.0
+   },
+   {
+    "text": "90ML",
+    "line": 17,
+    "left": 462,
+    "top": 1200,
+    "width": 95,
+    "height": 29,
+    "conf": 91.0
+   },
+   {
+    "text": "1",
+    "line": 18,
+    "left": 110,
+    "top": 1249,
+    "width": 10,
+    "height": 28,
+    "conf": 62.0
+   },
+   {
+    "text": "WALK",
+    "line": 18,
+    "left": 179,
+    "top": 1249,
+    "width": 99,
+    "height": 29,
+    "conf": 83.0
+   },
+   {
+    "text": "4.50",
+    "line": 18,
+    "left": 369,
+    "top": 1250,
+    "width": 70,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "4.50",
+    "line": 18,
+    "left": 531,
+    "top": 1251,
+    "width": 70,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "450",
+    "line": 18,
+    "left": 693,
+    "top": 1251,
+    "width": 69,
+    "height": 28,
+    "conf": 93.0
+   },
+   {
+    "text": "ZRL",
+    "line": 18,
+    "left": 793,
+    "top": 1251,
+    "width": 67,
+    "height": 29,
+    "conf": 91.0
+   },
+   {
+    "text": "Cloud",
+    "line": 19,
+    "left": 96,
+    "top": 1312,
+    "width": 100,
+    "height": 29,
+    "conf": 96.0
+   },
+   {
+    "text": "9",
+    "line": 19,
+    "left": 212,
+    "top": 1312,
+    "width": 20,
+    "height": 29,
+    "conf": 96.0
+   },
+   {
+    "text": "plus",
+    "line": 19,
+    "left": 247,
+    "top": 1314,
+    "width": 70,
+    "height": 35,
+    "conf": 96.0
+   },
+   {
+    "text": "22g",
+    "line": 19,
+    "left": 333,
+    "top": 1312,
+    "width": 62,
+    "height": 37,
+    "conf": 96.0
+   },
+   {
+    "text": "1",
+    "line": 20,
+    "left": 110,
+    "top": 1361,
+    "width": 10,
+    "height": 27,
+    "conf": 54.0
+   },
+   {
+    "text": "WALK",
+    "line": 20,
+    "left": 179,
+    "top": 1360,
+    "width": 99,
+    "height": 30,
+    "conf": 92.0
+   },
+   {
+    "text": "0.50",
+    "line": 20,
+    "left": 369,
+    "top": 1361,
+    "width": 70,
+    "height": 28,
+    "conf": 96.0
+   },
+   {
+    "text": "0.50",
+    "line": 20,
+    "left": 531,
+    "top": 1358,
+    "width": 68,
+    "height": 41,
+    "conf": 94.0
+   },
+   {
+    "text": "0.50",
+    "line": 20,
+    "left": 693,
+    "top": 1363,
+    "width": 69,
+    "height": 27,
+    "conf": 90.0
+   },
+   {
+    "text": "ZRL",
+    "line": 20,
+    "left": 794,
+    "top": 1363,
+    "width": 66,
+    "height": 28,
+    "conf": 91.0
+   },
+   {
+    "text": "*Total",
+    "line": 21,
+    "left": 94,
+    "top": 1447,
+    "width": 95,
+    "height": 31,
+    "conf": 89.0
+   },
+   {
+    "text": "Qty:",
+    "line": 21,
+    "left": 204,
+    "top": 1447,
+    "width": 70,
+    "height": 40,
+    "conf": 95.0
+   },
+   {
+    "text": "4.00",
+    "line": 21,
+    "left": 292,
+    "top": 1448,
+    "width": 78,
+    "height": 31,
+    "conf": 95.0
+   },
+   {
+    "text": "8",
+    "line": 21,
+    "left": 781,
+    "top": 1449,
+    "width": 19,
+    "height": 31,
+    "conf": 95.0
+   },
+   {
+    "text": "20",
+    "line": 21,
+    "left": 817,
+    "top": 1450,
+    "width": 42,
+    "height": 30,
+    "conf": 95.0
+   },
+   {
+    "text": "Total",
+    "line": 22,
+    "left": 96,
+    "top": 1514,
+    "width": 93,
+    "height": 32,
+    "conf": 95.0
+   },
+   {
+    "text": "Includes",
+    "line": 22,
+    "left": 206,
+    "top": 1514,
+    "width": 164,
+    "height": 33,
+    "conf": 95.0
+   },
+   {
+    "text": "GST",
+    "line": 22,
+    "left": 385,
+    "top": 1515,
+    "width": 83,
+    "height": 32,
+    "conf": 95.0
+   },
+   {
+    "text": "0%",
+    "line": 22,
+    "left": 483,
+    "top": 1516,
+    "width": 57,
+    "height": 32,
+    "conf": 95.0
+   },
+   {
+    "text": "8.20",
+    "line": 22,
+    "left": 781,
+    "top": 1517,
+    "width": 80,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "Customer's",
+    "line": 23,
+    "left": 93,
+    "top": 1577,
+    "width": 203,
+    "height": 39,
+    "conf": 91.0
+   },
+   {
+    "text": "Payment",
+    "line": 23,
+    "left": 312,
+    "top": 1577,
+    "width": 157,
+    "height": 41,
+    "conf": 96.0
+   },
+   {
+    "text": "|",
+    "line": 24,
+    "left": 0,
+    "top": 1664,
+    "width": 1,
+    "height": 8,
+    "conf": 80.0
+   },
+   {
+    "text": "Cash",
+    "line": 24,
+    "left": 96,
+    "top": 1635,
+    "width": 91,
+    "height": 46,
+    "conf": 96.0
+   },
+   {
+    "text": "20.20",
+    "line": 24,
+    "left": 759,
+    "top": 1643,
+    "width": 101,
+    "height": 30,
+    "conf": 96.0
+   },
+   {
+    "text": "Change",
+    "line": 25,
+    "left": 96,
+    "top": 1694,
+    "width": 142,
+    "height": 38,
+    "conf": 96.0
+   },
+   {
+    "text": "12.00",
+    "line": 25,
+    "left": 760,
+    "top": 1698,
+    "width": 100,
+    "height": 30,
+    "conf": 85.0
+   },
+   {
+    "text": "GST",
+    "line": 26,
+    "left": 96,
+    "top": 1782,
+    "width": 72,
+    "height": 29,
+    "conf": 96.0
+   },
+   {
+    "text": "Summary",
+    "line": 26,
+    "left": 182,
+    "top": 1782,
+    "width": 162,
+    "height": 37,
+    "conf": 96.0
+   },
+   {
+    "text": "Amount(RM)",
+    "line": 26,
+    "left": 429,
+    "top": 1784,
+    "width": 222,
+    "height": 36,
+    "conf": 91.0
+   },
+   {
+    "text": "Tax",
+    "line": 26,
+    "left": 704,
+    "top": 1785,
+    "width": 57,
+    "height": 29,
+    "conf": 92.0
+   },
+   {
+    "text": "{RM)",
+    "line": 26,
+    "left": 774,
+    "top": 1785,
+    "width": 79,
+    "height": 36,
+    "conf": 68.0
+   },
+   {
+    "text": "ZRL=0%",
+    "line": 27,
+    "left": 95,
+    "top": 1843,
+    "width": 156,
+    "height": 28,
+    "conf": 89.0
+   },
+   {
+    "text": "8.20",
+    "line": 27,
+    "left": 588,
+    "top": 1846,
+    "width": 63,
+    "height": 26,
+    "conf": 94.0
+   },
+   {
+    "text": "0.00",
+    "line": 27,
+    "left": 789,
+    "top": 1847,
+    "width": 64,
+    "height": 26,
+    "conf": 95.0
+   },
+   {
+    "text": "*Goods",
+    "line": 28,
+    "left": 199,
+    "top": 1919,
+    "width": 134,
+    "height": 32,
+    "conf": 76.0
+   },
+   {
+    "text": "sold",
+    "line": 28,
+    "left": 347,
+    "top": 1920,
+    "width": 76,
+    "height": 31,
+    "conf": 92.0
+   },
+   {
+    "text": "are",
+    "line": 28,
+    "left": 435,
+    "top": 1928,
+    "width": 59,
+    "height": 24,
+    "conf": 96.0
+   },
+   {
+    "text": "not",
+    "line": 28,
+    "left": 507,
+    "top": 1922,
+    "width": 58,
+    "height": 30,
+    "conf": 96.0
+   },
+   {
+    "text": "returnable",
+    "line": 28,
+    "left": 577,
+    "top": 1922,
+    "width": 187,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "Thank",
+    "line": 29,
+    "left": 124,
+    "top": 1969,
+    "width": 111,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "you",
+    "line": 29,
+    "left": 246,
+    "top": 1977,
+    "width": 68,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "for",
+    "line": 29,
+    "left": 327,
+    "top": 1970,
+    "width": 49,
+    "height": 31,
+    "conf": 95.0
+   },
+   {
+    "text": "shopping",
+    "line": 29,
+    "left": 387,
+    "top": 1970,
+    "width": 166,
+    "height": 41,
+    "conf": 95.0
+   },
+   {
+    "text": "at",
+    "line": 29,
+    "left": 567,
+    "top": 1972,
+    "width": 35,
+    "height": 31,
+    "conf": 93.0
+   },
+   {
+    "text": "PASARAYA",
+    "line": 29,
+    "left": 626,
+    "top": 1971,
+    "width": 212,
+    "height": 33,
+    "conf": 91.0
+   },
+   {
+    "text": "BORONG",
+    "line": 30,
+    "left": 211,
+    "top": 2016,
+    "width": 181,
+    "height": 32,
+    "conf": 90.0
+   },
+   {
+    "text": "PINTAR",
+    "line": 30,
+    "left": 406,
+    "top": 2017,
+    "width": 144,
+    "height": 32,
+    "conf": 91.0
+   },
+   {
+    "text": "SDN",
+    "line": 30,
+    "left": 566,
+    "top": 2018,
+    "width": 83,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "BHD",
+    "line": 30,
+    "left": 663,
+    "top": 2018,
+    "width": 85,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "an",
+    "line": 31,
+    "left": 445,
+    "top": 2141,
+    "width": 24,
+    "height": 19,
+    "conf": 36.0
+   }
+  ],
+  "text": "PASARAYA BORONG PINTAR\nSDN BHD\nBR No.: (124525-H)\nNO 19-G&19-1&19-2 JALAN TASIK UTAMA 4,\nMEDAN NIAGA TASIK DAMA!\n016-5498845,\nGST No. :\n14/03/2018 557:07PM\nTAX INVOICE\nTRN: CROO08964\nCOUNTER 3 CASHIER: 1\nQTY UOM UNITAmt Exe. Amt Inc. GST\nPrice Tax Tax Code\n| WALL'S TOPTEN CHOCOLATE 73ML\n1 WALK 1.60 1.60 1.60 ZRL\nWALL'S TOPTEN CHOCOLATE 73ML\n1 WALK 1 60 1.60 1.60 ZRL\nMAGNUM ALMOND 90ML\n1 WALK 4.50 4.50 450 ZRL\nCloud 9 plus 22g\n1 WALK 0.50 0.50 0.50 ZRL\n*Total Qty: 4.00 8 20\nTotal Includes GST 0% 8.20\nCustomer's Payment\n| Cash 20.20\nChange 12.00\nGST Summary Amount(RM) Tax {RM)\nZRL=0% 8.20 0.00\n*Goods sold are not returnable\nThank you for shopping at PASARAYA\nBORONG PINTAR SDN BHD\nan",
+  "expected_total": 8.2,
+  "merchant": "PASARAYA BORONG PINTAR",
+  "date": "2018-03-14",
+  "total": 8.2,
+  "confidence": 0.848,
+  "journal": {
+   "date": "2018-03-14",
+   "memo": "PASARAYA BORONG PINTAR",
+   "lines": [
+    {
+     "account": "6900",
+     "name": "General expense",
+     "debit": 8.2,
+     "credit": 0.0
+    },
+    {
+     "account": "1010",
+     "name": "Cash on hand",
+     "debit": 0.0,
+     "credit": 8.2
+    }
+   ],
+   "balanced": true,
+   "classification": "no keyword matched, default account"
+  }
+ },
+ {
+  "id": "042",
+  "tokens": [
+   {
+    "text": "Geoventure",
+    "line": 0,
+    "left": 213,
+    "top": 113,
+    "width": 163,
+    "height": 23,
+    "conf": 91.0
+   },
+   {
+    "text": "Taste",
+    "line": 1,
+    "left": 84,
+    "top": 147,
+    "width": 76,
+    "height": 22,
+    "conf": 78.0
+   },
+   {
+    "text": "Of",
+    "line": 1,
+    "left": 179,
+    "top": 147,
+    "width": 29,
+    "height": 22,
+    "conf": 92.0
+   },
+   {
+    "text": "The",
+    "line": 1,
+    "left": 235,
+    "top": 147,
+    "width": 41,
+    "height": 22,
+    "conf": 96.0
+   },
+   {
+    "text": "World",
+    "line": 1,
+    "left": 296,
+    "top": 147,
+    "width": 80,
+    "height": 23,
+    "conf": 96.0
+   },
+   {
+    "text": "Sdn",
+    "line": 1,
+    "left": 397,
+    "top": 147,
+    "width": 46,
+    "height": 23,
+    "conf": 96.0
+   },
+   {
+    "text": "Bhd",
+    "line": 1,
+    "left": 463,
+    "top": 148,
+    "width": 47,
+    "height": 22,
+    "conf": 96.0
+   },
+   {
+    "text": "965857-A",
+    "line": 2,
+    "left": 229,
+    "top": 179,
+    "width": 132,
+    "height": 24,
+    "conf": 61.0
+   },
+   {
+    "text": "Lot",
+    "line": 3,
+    "left": 123,
+    "top": 213,
+    "width": 36,
+    "height": 17,
+    "conf": 95.0
+   },
+   {
+    "text": "38.",
+    "line": 3,
+    "left": 179,
+    "top": 213,
+    "width": 24,
+    "height": 18,
+    "conf": 80.0
+   },
+   {
+    "text": "39",
+    "line": 3,
+    "left": 233,
+    "top": 212,
+    "width": 24,
+    "height": 18,
+    "conf": 95.0
+   },
+   {
+    "text": "101",
+    "line": 3,
+    "left": 278,
+    "top": 212,
+    "width": 30,
+    "height": 18,
+    "conf": 69.0
+   },
+   {
+    "text": "Boulevard,",
+    "line": 3,
+    "left": 328,
+    "top": 213,
+    "width": 128,
+    "height": 19,
+    "conf": 80.0
+   },
+   {
+    "text": "Jalan",
+    "line": 4,
+    "left": 40,
+    "top": 240,
+    "width": 65,
+    "height": 17,
+    "conf": 90.0
+   },
+   {
+    "text": "Kenari",
+    "line": 4,
+    "left": 122,
+    "top": 240,
+    "width": 76,
+    "height": 17,
+    "conf": 90.0
+   },
+   {
+    "text": "5,",
+    "line": 4,
+    "left": 219,
+    "top": 239,
+    "width": 10,
+    "height": 17,
+    "conf": 78.0
+   },
+   {
+    "text": "Bandar",
+    "line": 4,
+    "left": 260,
+    "top": 239,
+    "width": 73,
+    "height": 18,
+    "conf": 96.0
+   },
+   {
+    "text": "Puchong",
+    "line": 4,
+    "left": 356,
+    "top": 239,
+    "width": 93,
+    "height": 22,
+    "conf": 96.0
+   },
+   {
+    "text": "Jaya,",
+    "line": 4,
+    "left": 466,
+    "top": 240,
+    "width": 58,
+    "height": 21,
+    "conf": 93.0
+   },
+   {
+    "text": "47170",
+    "line": 5,
+    "left": 122,
+    "top": 265,
+    "width": 67,
+    "height": 19,
+    "conf": 95.0
+   },
+   {
+    "text": "Puchong,",
+    "line": 5,
+    "left": 205,
+    "top": 266,
+    "width": 100,
+    "height": 21,
+    "conf": 89.0
+   },
+   {
+    "text": "Selangor",
+    "line": 5,
+    "left": 329,
+    "top": 267,
+    "width": 100,
+    "height": 21,
+    "conf": 63.0
+   },
+   {
+    "text": "TEL:",
+    "line": 6,
+    "left": 167,
+    "top": 294,
+    "width": 35,
+    "height": 17,
+    "conf": 94.0
+   },
+   {
+    "text": "03",
+    "line": 6,
+    "left": 232,
+    "top": 292,
+    "width": 25,
+    "height": 20,
+    "conf": 86.0
+   },
+   {
+    "text": "-",
+    "line": 6,
+    "left": 275,
+    "top": 301,
+    "width": 6,
+    "height": 2,
+    "conf": 78.0
+   },
+   {
+    "text": "8079",
+    "line": 6,
+    "left": 301,
+    "top": 293,
+    "width": 52,
+    "height": 19,
+    "conf": 96.0
+   },
+   {
+    "text": "0255",
+    "line": 6,
+    "left": 370,
+    "top": 293,
+    "width": 52,
+    "height": 19,
+    "conf": 96.0
+   },
+   {
+    "text": "GST",
+    "line": 7,
+    "left": 123,
+    "top": 321,
+    "width": 35,
+    "height": 19,
+    "conf": 88.0
+   },
+   {
+    "text": "REG",
+    "line": 7,
+    "left": 177,
+    "top": 321,
+    "width": 39,
+    "height": 18,
+    "conf": 88.0
+   },
+   {
+    "text": "NO:",
+    "line": 7,
+    "left": 232,
+    "top": 321,
+    "width": 26,
+    "height": 18,
+    "conf": 93.0
+   },
+   {
+    "text": "000136577024",
+    "line": 7,
+    "left": 287,
+    "top": 321,
+    "width": 162,
+    "height": 19,
+    "conf": 93.0
+   },
+   {
+    "text": "RESERVATION",
+    "line": 8,
+    "left": 46,
+    "top": 349,
+    "width": 181,
+    "height": 23,
+    "conf": 96.0
+   },
+   {
+    "text": "NO:",
+    "line": 8,
+    "left": 246,
+    "top": 349,
+    "width": 42,
+    "height": 22,
+    "conf": 93.0
+   },
+   {
+    "text": "010",
+    "line": 8,
+    "left": 313,
+    "top": 349,
+    "width": 47,
+    "height": 23,
+    "conf": 89.0
+   },
+   {
+    "text": "-",
+    "line": 8,
+    "left": 389,
+    "top": 360,
+    "width": 4,
+    "height": 1,
+    "conf": 66.0
+   },
+   {
+    "text": "7745055",
+    "line": 8,
+    "left": 417,
+    "top": 349,
+    "width": 110,
+    "height": 23,
+    "conf": 0.0
+   },
+   {
+    "text": "SIMPLIFIED",
+    "line": 9,
+    "left": 113,
+    "top": 381,
+    "width": 164,
+    "height": 24,
+    "conf": 94.0
+   },
+   {
+    "text": "TAX",
+    "line": 9,
+    "left": 301,
+    "top": 382,
+    "width": 42,
+    "height": 22,
+    "conf": 93.0
+   },
+   {
+    "text": "INVOICE",
+    "line": 9,
+    "left": 369,
+    "top": 382,
+    "width": 107,
+    "height": 23,
+    "conf": 93.0
+   },
+   {
+    "text": "Invoice",
+    "line": 10,
+    "left": 18,
+    "top": 451,
+    "width": 88,
+    "height": 18,
+    "conf": 96.0
+   },
+   {
+    "text": "\u00a9",
+    "line": 10,
+    "left": 122,
+    "top": 447,
+    "width": 11,
+    "height": 31,
+    "conf": 34.0
+   },
+   {
+    "text": "681355",
+    "line": 10,
+    "left": 137,
+    "top": 451,
+    "width": 79,
+    "height": 18,
+    "conf": 47.0
+   },
+   {
+    "text": "Cashier",
+    "line": 10,
+    "left": 288,
+    "top": 451,
+    "width": 86,
+    "height": 18,
+    "conf": 92.0
+   },
+   {
+    "text": "NINI",
+    "line": 10,
+    "left": 398,
+    "top": 451,
+    "width": 48,
+    "height": 18,
+    "conf": 90.0
+   },
+   {
+    "text": "POS",
+    "line": 11,
+    "left": 15,
+    "top": 478,
+    "width": 37,
+    "height": 18,
+    "conf": 93.0
+   },
+   {
+    "text": "No-1",
+    "line": 11,
+    "left": 68,
+    "top": 478,
+    "width": 48,
+    "height": 18,
+    "conf": 0.0
+   },
+   {
+    "text": "Pax",
+    "line": 11,
+    "left": 288,
+    "top": 474,
+    "width": 36,
+    "height": 31,
+    "conf": 95.0
+   },
+   {
+    "text": "0",
+    "line": 11,
+    "left": 384,
+    "top": 478,
+    "width": 11,
+    "height": 18,
+    "conf": 85.0
+   },
+   {
+    "text": "Date",
+    "line": 12,
+    "left": 15,
+    "top": 505,
+    "width": 50,
+    "height": 18,
+    "conf": 96.0
+   },
+   {
+    "text": "5/3/2018",
+    "line": 12,
+    "left": 110,
+    "top": 505,
+    "width": 107,
+    "height": 18,
+    "conf": 24.0
+   },
+   {
+    "text": "22:52:33",
+    "line": 12,
+    "left": 234,
+    "top": 504,
+    "width": 105,
+    "height": 18,
+    "conf": 39.0
+   },
+   {
+    "text": "Table",
+    "line": 13,
+    "left": 15,
+    "top": 532,
+    "width": 93,
+    "height": 27,
+    "conf": 96.0
+   },
+   {
+    "text": "No",
+    "line": 13,
+    "left": 132,
+    "top": 533,
+    "width": 35,
+    "height": 26,
+    "conf": 89.0
+   },
+   {
+    "text": ":",
+    "line": 13,
+    "left": 197,
+    "top": 542,
+    "width": 2,
+    "height": 16,
+    "conf": 85.0
+   },
+   {
+    "text": "C38",
+    "line": 13,
+    "left": 229,
+    "top": 533,
+    "width": 56,
+    "height": 26,
+    "conf": 52.0
+   },
+   {
+    "text": "(TEM",
+    "line": 14,
+    "left": 42,
+    "top": 596,
+    "width": 45,
+    "height": 17,
+    "conf": 42.0
+   },
+   {
+    "text": "QTY",
+    "line": 14,
+    "left": 179,
+    "top": 596,
+    "width": 34,
+    "height": 17,
+    "conf": 77.0
+   },
+   {
+    "text": "UP",
+    "line": 14,
+    "left": 256,
+    "top": 596,
+    "width": 10,
+    "height": 16,
+    "conf": 0.0
+   },
+   {
+    "text": "(RMI",
+    "line": 14,
+    "left": 292,
+    "top": 596,
+    "width": 45,
+    "height": 17,
+    "conf": 0.0
+   },
+   {
+    "text": "DISC",
+    "line": 14,
+    "left": 340,
+    "top": 591,
+    "width": 53,
+    "height": 30,
+    "conf": 53.0
+   },
+   {
+    "text": "(uo)",
+    "line": 14,
+    "left": 401,
+    "top": 591,
+    "width": 26,
+    "height": 30,
+    "conf": 23.0
+   },
+   {
+    "text": "AmL+GST",
+    "line": 14,
+    "left": 434,
+    "top": 596,
+    "width": 86,
+    "height": 17,
+    "conf": 34.0
+   },
+   {
+    "text": "(RMD",
+    "line": 14,
+    "left": 529,
+    "top": 596,
+    "width": 38,
+    "height": 17,
+    "conf": 79.0
+   },
+   {
+    "text": "S",
+    "line": 15,
+    "left": 15,
+    "top": 649,
+    "width": 10,
+    "height": 18,
+    "conf": 82.0
+   },
+   {
+    "text": "Tiger",
+    "line": 15,
+    "left": 41,
+    "top": 648,
+    "width": 60,
+    "height": 22,
+    "conf": 96.0
+   },
+   {
+    "text": "Bucket",
+    "line": 15,
+    "left": 123,
+    "top": 649,
+    "width": 79,
+    "height": 18,
+    "conf": 96.0
+   },
+   {
+    "text": "GTGO2",
+    "line": 16,
+    "left": 41,
+    "top": 675,
+    "width": 66,
+    "height": 19,
+    "conf": 62.0
+   },
+   {
+    "text": "1",
+    "line": 16,
+    "left": 195,
+    "top": 676,
+    "width": 4,
+    "height": 17,
+    "conf": 36.0
+   },
+   {
+    "text": "55.",
+    "line": 16,
+    "left": 261,
+    "top": 676,
+    "width": 24,
+    "height": 17,
+    "conf": 91.0
+   },
+   {
+    "text": "00",
+    "line": 16,
+    "left": 302,
+    "top": 676,
+    "width": 25,
+    "height": 17,
+    "conf": 96.0
+   },
+   {
+    "text": "0+0",
+    "line": 16,
+    "left": 412,
+    "top": 676,
+    "width": 39,
+    "height": 18,
+    "conf": 64.0
+   },
+   {
+    "text": "58",
+    "line": 16,
+    "left": 495,
+    "top": 676,
+    "width": 25,
+    "height": 18,
+    "conf": 67.0
+   },
+   {
+    "text": "30",
+    "line": 16,
+    "left": 537,
+    "top": 676,
+    "width": 24,
+    "height": 17,
+    "conf": 85.0
+   },
+   {
+    "text": "S",
+    "line": 17,
+    "left": 15,
+    "top": 730,
+    "width": 10,
+    "height": 19,
+    "conf": 91.0
+   },
+   {
+    "text": "Service",
+    "line": 17,
+    "left": 69,
+    "top": 730,
+    "width": 93,
+    "height": 19,
+    "conf": 40.0
+   },
+   {
+    "text": "Chre",
+    "line": 17,
+    "left": 178,
+    "top": 730,
+    "width": 53,
+    "height": 22,
+    "conf": 61.0
+   },
+   {
+    "text": "(ine!",
+    "line": 17,
+    "left": 238,
+    "top": 731,
+    "width": 57,
+    "height": 19,
+    "conf": 58.0
+   },
+   {
+    "text": "GST",
+    "line": 17,
+    "left": 316,
+    "top": 730,
+    "width": 35,
+    "height": 18,
+    "conf": 93.0
+   },
+   {
+    "text": "6%)",
+    "line": 17,
+    "left": 371,
+    "top": 730,
+    "width": 33,
+    "height": 18,
+    "conf": 93.0
+   },
+   {
+    "text": "RM",
+    "line": 17,
+    "left": 467,
+    "top": 731,
+    "width": 26,
+    "height": 17,
+    "conf": 89.0
+   },
+   {
+    "text": "5",
+    "line": 17,
+    "left": 509,
+    "top": 731,
+    "width": 10,
+    "height": 17,
+    "conf": 80.0
+   },
+   {
+    "text": "83",
+    "line": 17,
+    "left": 536,
+    "top": 731,
+    "width": 24,
+    "height": 18,
+    "conf": 80.0
+   },
+   {
+    "text": "Total",
+    "line": 18,
+    "left": 69,
+    "top": 758,
+    "width": 62,
+    "height": 18,
+    "conf": 92.0
+   },
+   {
+    "text": "Sales(Inel",
+    "line": 18,
+    "left": 152,
+    "top": 757,
+    "width": 130,
+    "height": 20,
+    "conf": 55.0
+   },
+   {
+    "text": "GST",
+    "line": 18,
+    "left": 302,
+    "top": 757,
+    "width": 36,
+    "height": 18,
+    "conf": 88.0
+   },
+   {
+    "text": "6%)",
+    "line": 18,
+    "left": 358,
+    "top": 757,
+    "width": 33,
+    "height": 19,
+    "conf": 94.0
+   },
+   {
+    "text": "RM",
+    "line": 18,
+    "left": 454,
+    "top": 758,
+    "width": 25,
+    "height": 17,
+    "conf": 94.0
+   },
+   {
+    "text": "64",
+    "line": 18,
+    "left": 495,
+    "top": 759,
+    "width": 24,
+    "height": 17,
+    "conf": 89.0
+   },
+   {
+    "text": "13",
+    "line": 18,
+    "left": 539,
+    "top": 758,
+    "width": 21,
+    "height": 17,
+    "conf": 89.0
+   },
+   {
+    "text": "Rounding",
+    "line": 19,
+    "left": 69,
+    "top": 785,
+    "width": 107,
+    "height": 20,
+    "conf": 95.0
+   },
+   {
+    "text": "Adjustment",
+    "line": 19,
+    "left": 193,
+    "top": 785,
+    "width": 131,
+    "height": 20,
+    "conf": 93.0
+   },
+   {
+    "text": "RM",
+    "line": 19,
+    "left": 467,
+    "top": 785,
+    "width": 26,
+    "height": 17,
+    "conf": 95.0
+   },
+   {
+    "text": "0",
+    "line": 19,
+    "left": 508,
+    "top": 784,
+    "width": 12,
+    "height": 18,
+    "conf": 44.0
+   },
+   {
+    "text": "02",
+    "line": 19,
+    "left": 536,
+    "top": 784,
+    "width": 24,
+    "height": 18,
+    "conf": 76.0
+   },
+   {
+    "text": "CASH",
+    "line": 20,
+    "left": 66,
+    "top": 890,
+    "width": 98,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "RM",
+    "line": 20,
+    "left": 347,
+    "top": 890,
+    "width": 46,
+    "height": 31,
+    "conf": 96.0
+   },
+   {
+    "text": "100.",
+    "line": 20,
+    "left": 427,
+    "top": 889,
+    "width": 80,
+    "height": 32,
+    "conf": 96.0
+   },
+   {
+    "text": "00",
+    "line": 20,
+    "left": 526,
+    "top": 889,
+    "width": 46,
+    "height": 32,
+    "conf": 95.0
+   },
+   {
+    "text": "Main",
+    "line": 21,
+    "left": 15,
+    "top": 997,
+    "width": 52,
+    "height": 18,
+    "conf": 93.0
+   },
+   {
+    "text": "Item",
+    "line": 21,
+    "left": 88,
+    "top": 997,
+    "width": 48,
+    "height": 18,
+    "conf": 53.0
+   },
+   {
+    "text": "Count",
+    "line": 21,
+    "left": 152,
+    "top": 997,
+    "width": 63,
+    "height": 18,
+    "conf": 92.0
+   },
+   {
+    "text": "1",
+    "line": 21,
+    "left": 553,
+    "top": 998,
+    "width": 5,
+    "height": 16,
+    "conf": 96.0
+   },
+   {
+    "text": "Total",
+    "line": 22,
+    "left": 16,
+    "top": 1024,
+    "width": 61,
+    "height": 18,
+    "conf": 86.0
+   },
+   {
+    "text": "Discount",
+    "line": 22,
+    "left": 97,
+    "top": 1024,
+    "width": 105,
+    "height": 18,
+    "conf": 95.0
+   },
+   {
+    "text": "RM",
+    "line": 22,
+    "left": 468,
+    "top": 1023,
+    "width": 26,
+    "height": 18,
+    "conf": 89.0
+   },
+   {
+    "text": "0",
+    "line": 22,
+    "left": 510,
+    "top": 1023,
+    "width": 11,
+    "height": 18,
+    "conf": 58.0
+   },
+   {
+    "text": "00",
+    "line": 22,
+    "left": 537,
+    "top": 1023,
+    "width": 25,
+    "height": 19,
+    "conf": 95.0
+   },
+   {
+    "text": "GST",
+    "line": 23,
+    "left": 15,
+    "top": 1078,
+    "width": 38,
+    "height": 18,
+    "conf": 92.0
+   },
+   {
+    "text": "Summa:",
+    "line": 23,
+    "left": 70,
+    "top": 1078,
+    "width": 73,
+    "height": 18,
+    "conf": 64.0
+   },
+   {
+    "text": "y",
+    "line": 23,
+    "left": 153,
+    "top": 1084,
+    "width": 10,
+    "height": 14,
+    "conf": 92.0
+   },
+   {
+    "text": "Amount",
+    "line": 23,
+    "left": 249,
+    "top": 1078,
+    "width": 78,
+    "height": 17,
+    "conf": 95.0
+   },
+   {
+    "text": "(RM)",
+    "line": 23,
+    "left": 336,
+    "top": 1077,
+    "width": 42,
+    "height": 19,
+    "conf": 95.0
+   },
+   {
+    "text": "Tax",
+    "line": 23,
+    "left": 470,
+    "top": 1078,
+    "width": 35,
+    "height": 17,
+    "conf": 96.0
+   },
+   {
+    "text": "(RM)",
+    "line": 23,
+    "left": 515,
+    "top": 1078,
+    "width": 42,
+    "height": 18,
+    "conf": 96.0
+   },
+   {
+    "text": "$",
+    "line": 24,
+    "left": 16,
+    "top": 1104,
+    "width": 10,
+    "height": 18,
+    "conf": 15.0
+   },
+   {
+    "text": "6%",
+    "line": 24,
+    "left": 112,
+    "top": 1104,
+    "width": 25,
+    "height": 17,
+    "conf": 69.0
+   },
+   {
+    "text": "60.",
+    "line": 24,
+    "left": 318,
+    "top": 1104,
+    "width": 25,
+    "height": 16,
+    "conf": 82.0
+   },
+   {
+    "text": "50",
+    "line": 24,
+    "left": 359,
+    "top": 1103,
+    "width": 25,
+    "height": 17,
+    "conf": 82.0
+   },
+   {
+    "text": "3.",
+    "line": 24,
+    "left": 511,
+    "top": 1104,
+    "width": 10,
+    "height": 17,
+    "conf": 81.0
+   },
+   {
+    "text": "63",
+    "line": 24,
+    "left": 538,
+    "top": 1104,
+    "width": 24,
+    "height": 17,
+    "conf": 81.0
+   },
+   {
+    "text": "Z",
+    "line": 25,
+    "left": 16,
+    "top": 1130,
+    "width": 10,
+    "height": 17,
+    "conf": 79.0
+   },
+   {
+    "text": "Ov",
+    "line": 25,
+    "left": 112,
+    "top": 1129,
+    "width": 25,
+    "height": 18,
+    "conf": 18.0
+   },
+   {
+    "text": "0",
+    "line": 25,
+    "left": 331,
+    "top": 1129,
+    "width": 12,
+    "height": 17,
+    "conf": 84.0
+   },
+   {
+    "text": "60",
+    "line": 25,
+    "left": 359,
+    "top": 1128,
+    "width": 25,
+    "height": 18,
+    "conf": 74.0
+   },
+   {
+    "text": "0.",
+    "line": 25,
+    "left": 510,
+    "top": 1129,
+    "width": 12,
+    "height": 17,
+    "conf": 49.0
+   },
+   {
+    "text": "00",
+    "line": 25,
+    "left": 538,
+    "top": 1129,
+    "width": 25,
+    "height": 17,
+    "conf": 75.0
+   }
+  ],
+  "text": "Geoventure\nTaste Of The World Sdn Bhd\n965857-A\nLot 38. 39 101 Boulevard,\nJalan Kenari 5, Bandar Puchong Jaya,\n47170 Puchong, Selangor\nTEL: 03 - 8079 0255\nGST REG NO: 000136577024\nRESERVATION NO: 010 - 7745055\nSIMPLIFIED TAX INVOICE\nInvoice \u00a9 681355 Cashier NINI\nPOS No-1 Pax 0\nDate 5/3/2018 22:52:33\nTable No : C38\n(TEM QTY UP (RMI DISC (uo) AmL+GST (RMD\nS Tiger Bucket\nGTGO2 1 55. 00 0+0 58 30\nS Service Chre (ine! GST 6%) RM 5 83\nTotal Sales(Inel GST 6%) RM 64 13\nRounding Adjustment RM 0 02\nCASH RM 100. 00\nMain Item Count 1\nTotal Discount RM 0 00\nGST Summa: y Amount (RM) Tax (RM)\n$ 6% 60. 50 3. 63\nZ Ov 0 60 0. 00",
+  "expected_total": 64.15,
+  "merchant": "Jalan Kenari 5, Bandar Puchong Jaya,",
+  "date": "2018-03-05",
+  "total": 6.0,
+  "confidence": 0.53,
+  "journal": {
+   "date": "2018-03-05",
+   "memo": "Jalan Kenari 5, Bandar Puchong Jaya,",
+   "lines": [
+    {
+     "account": "6900",
+     "name": "General expense",
+     "debit": 6.0,
+     "credit": 0.0
+    },
+    {
+     "account": "1010",
+     "name": "Cash on hand",
+     "debit": 0.0,
+     "credit": 6.0
+    }
+   ],
+   "balanced": true,
+   "classification": "no keyword matched, default account"
+  }
+ }
+]

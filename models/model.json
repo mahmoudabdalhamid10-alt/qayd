@@ -1,0 +1,50 @@
+{
+ "feature_names": [
+  "has_cents",
+  "has_currency",
+  "value_ratio",
+  "is_max",
+  "top2_value",
+  "line_position",
+  "vertical_position",
+  "horizontal_position",
+  "font_size",
+  "keyword_same_line",
+  "keyword_prev_lines",
+  "keyword_distance",
+  "after_first_keyword",
+  "tokens_on_line",
+  "text_length"
+ ],
+ "weights": [
+  1.654288421382874,
+  1.0898892089922008,
+  -1.861543851849688,
+  -0.3093658122867882,
+  -2.7149216862380903,
+  -0.2033664614717205,
+  -1.148909020337223,
+  0.40749081700349843,
+  0.5323883124356855,
+  1.2325960397151616,
+  0.09319972015548542,
+  -2.2585351134615297,
+  0.005523637082914851,
+  1.1959826266839197,
+  2.1122539526404442
+ ],
+ "intercept": -2.961125581925504,
+ "tolerance": 0.011,
+ "metrics": {
+  "n_receipts": 143,
+  "n_train": 100,
+  "n_test": 43,
+  "token_auc": 0.9138,
+  "token_f1": 0.1964,
+  "total_exact_ml": 0.6977,
+  "total_exact_regex": 0.3488,
+  "total_mae": 109.0093,
+  "date_exact": 0.8372,
+  "merchant_fuzzy": 0.4186
+ }
+}
